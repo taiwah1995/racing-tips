@@ -2208,6 +2208,21 @@
     return cls ? '<span class="' + cls + '">' + escapeHtml(text) + '</span>' : escapeHtml(text);
   }
 
+  /** Last-season rate and Δ% in one cell, e.g. 11.7% (+88.3%). */
+  function comboPrevRateDeltaHtml(now, prev) {
+    const prevRate = comboRateHtml(prev);
+    if (!prevRate) return '—';
+    let deltaHtml = '—';
+    if (Number.isFinite(now) && Number.isFinite(prev)) {
+      const delta = Math.round((now - prev) * 10) / 10;
+      const text = (delta > 0 ? '+' : '') + comboPctText(delta);
+      const cls = delta > 0 ? 'combo-pos' : (delta < 0 ? 'combo-neg' : '');
+      deltaHtml = cls ? '<span class="' + cls + '">' + escapeHtml(text) + '</span>' : escapeHtml(text);
+    }
+    return '<span class="combo-prev-cell"><span class="combo-prev-rate">' + prevRate +
+      '</span> <span class="combo-prev-delta">(' + deltaHtml + ')</span></span>';
+  }
+
   function comboSuccessHtml(map) {
     const rows = comboSuccessRows(map);
     if (!rows.length) return '<p class="combo-empty">今季未有符合組合</p>';
@@ -2239,14 +2254,14 @@
   function comboRankHtml(map) {
     const rows = comboRankRows(map);
     const compareHead = comboCompare
-      ? '<th>上季出賽</th><th>Δ勝出</th><th>Δ上名</th>'
+      ? '<th>上季<br>出賽</th><th>上季<br>勝出%</th><th>上季<br>上名%</th>'
       : '';
     const body = rows.length
       ? rows.map((row) => {
         const compare = comboCompare
           ? '<td>' + (row.prev ? escapeHtml(comboCountText(row.prev.n)) : '—') + '</td>' +
-            '<td>' + comboDeltaHtml(row.now.win, row.prev && row.prev.win) + '</td>' +
-            '<td>' + comboDeltaHtml(row.now.place, row.prev && row.prev.place) + '</td>'
+            '<td>' + comboPrevRateDeltaHtml(row.now.win, row.prev && row.prev.win) + '</td>' +
+            '<td>' + comboPrevRateDeltaHtml(row.now.place, row.prev && row.prev.place) + '</td>'
           : '';
         return '<tr>' +
           '<td class="combo-name">' + escapeHtml(comboPairText(row.now)) + '</td>' +
@@ -2256,7 +2271,7 @@
           compare + '</tr>';
       }).join('')
       : '<tr><td class="combo-name" colspan="' + (comboCompare ? 7 : 4) + '">沒有符合的組合</td></tr>';
-    return '<table class="combo-table"><thead><tr>' +
+    return '<table class="combo-table' + (comboCompare ? ' combo-table-compare' : '') + '"><thead><tr>' +
       '<th class="combo-name">組合</th><th>出賽</th><th>勝出%</th><th>上名%</th>' +
       compareHead + '</tr></thead><tbody>' + body + '</tbody></table>';
   }

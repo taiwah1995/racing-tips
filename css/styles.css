@@ -1204,6 +1204,63 @@ body {
   font-weight: 700;
 }
 
+/* Compare-last-season rank table only: fit 7 columns in the 430px phone frame. */
+#view-combo .combo-scroll:has(.combo-table-compare) {
+  overflow-x: hidden;
+}
+#view-combo .combo-table-compare {
+  width: 100%;
+  table-layout: fixed;
+  white-space: normal;
+  font-size: clamp(0.58rem, 2.55vw, 0.68rem);
+  letter-spacing: -0.02em;
+}
+#view-combo .combo-table-compare th,
+#view-combo .combo-table-compare td {
+  padding: 5px 2px;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+#view-combo .combo-table-compare th.combo-name,
+#view-combo .combo-table-compare td.combo-name {
+  width: 22%;
+  padding-left: 6px;
+  padding-right: 4px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+#view-combo .combo-table-compare th:nth-child(2),
+#view-combo .combo-table-compare td:nth-child(2),
+#view-combo .combo-table-compare th:nth-child(5),
+#view-combo .combo-table-compare td:nth-child(5) {
+  width: 8%;
+}
+#view-combo .combo-table-compare th:nth-child(3),
+#view-combo .combo-table-compare td:nth-child(3),
+#view-combo .combo-table-compare th:nth-child(4),
+#view-combo .combo-table-compare td:nth-child(4) {
+  width: 11%;
+}
+#view-combo .combo-table-compare th:nth-child(6),
+#view-combo .combo-table-compare td:nth-child(6),
+#view-combo .combo-table-compare th:nth-child(7),
+#view-combo .combo-table-compare td:nth-child(7) {
+  width: 20%;
+}
+#view-combo .combo-table-compare .combo-prev-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+#view-combo .combo-table-compare .combo-prev-rate,
+#view-combo .combo-table-compare .combo-prev-delta {
+  display: block;
+  white-space: nowrap;
+}
+
+
 /* ===== 波盤推介 (#/football). Scoped so racing pages stay unchanged. ===== */
 #view-football {
   overflow-x: hidden;
