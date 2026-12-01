@@ -1,6 +1,21 @@
 {
   "meetings": [
     {
+      "id": "2026-12-02-hv",
+      "date": "2026-12-02",
+      "venue": "快活谷",
+      "venueCode": "HV",
+      "raceCount": 9,
+      "label": null,
+      "file": "meetings/2026-12-02-hv.json",
+      "banker": {
+        "race": 4,
+        "no": 8,
+        "name": "禾道威",
+        "odds": 3.6
+      }
+    },
+    {
       "id": "2026-11-29-st",
       "date": "2026-11-29",
       "venue": "沙田",
