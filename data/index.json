@@ -1,6 +1,22 @@
 {
   "meetings": [
     {
+      "id": "2026-12-06-st",
+      "date": "2026-12-06",
+      "venue": "沙田",
+      "venueCode": "ST",
+      "raceCount": 11,
+      "label": null,
+      "file": "meetings/2026-12-06-st.json",
+      "banker": {
+        "race": 1,
+        "no": 1,
+        "name": "銀亮濠俠",
+        "odds": 4.3
+      },
+      "bankerPlace": null
+    },
+    {
       "id": "2026-12-02-hv",
       "date": "2026-12-02",
       "venue": "快活谷",
