@@ -1,6 +1,22 @@
 {
   "meetings": [
     {
+      "id": "2026-12-09-hv",
+      "date": "2026-12-09",
+      "venue": "快活谷",
+      "venueCode": "HV",
+      "raceCount": 9,
+      "label": null,
+      "file": "meetings/2026-12-09-hv.json",
+      "banker": {
+        "race": 5,
+        "no": 9,
+        "name": "金駒永騰",
+        "odds": 5.3
+      },
+      "bankerPlace": null
+    },
+    {
       "id": "2026-12-06-st",
       "date": "2026-12-06",
       "venue": "沙田",
