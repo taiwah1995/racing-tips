@@ -271,18 +271,6 @@
   ],
   "dailyPicks": [
     {
-      "race": 5,
-      "class": "四班",
-      "distance": 1650,
-      "no": 9,
-      "name": "金駒永騰",
-      "style": "前",
-      "odds": 5.3,
-      "badge": "⭐ 全日心水",
-      "oddsWin": null,
-      "oddsPlace": null
-    },
-    {
       "race": 3,
       "class": "四班",
       "distance": 1200,
@@ -290,6 +278,18 @@
       "name": "創寶駒",
       "style": "中",
       "odds": 4,
+      "badge": "⭐ 全日心水",
+      "oddsWin": null,
+      "oddsPlace": null
+    },
+    {
+      "race": 5,
+      "class": "四班",
+      "distance": 1650,
+      "no": 9,
+      "name": "金駒永騰",
+      "style": "前",
+      "odds": 5.3,
       "oddsWin": null,
       "oddsPlace": null
     },
