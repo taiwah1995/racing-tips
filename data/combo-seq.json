@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "pairs": {
     "丁|何澤堯": {
       "seq": "X",
@@ -100,6 +100,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "丁|金美琪": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "丁|金誠剛": {
       "seq": "XXXXXXXP",
       "gap": 7,
@@ -137,11 +146,11 @@
       "winOddsMax": null
     },
     "伍|何澤堯": {
-      "seq": "XXXPWXPXXX",
-      "gap": 3,
-      "starts": 41,
+      "seq": "XPXXXPWXPX",
+      "gap": 1,
+      "starts": 43,
       "wins": 9,
-      "places": 18,
+      "places": 19,
       "winOddsMin": 2.0,
       "winOddsMax": 34.0
     },
@@ -169,6 +178,24 @@
       "starts": 3,
       "wins": 0,
       "places": 2,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "伍|巴米高": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "伍|布宜學": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
       "winOddsMin": null,
       "winOddsMax": null
     },
@@ -235,6 +262,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "伍|莫雅": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "伍|蔡明紹": {
       "seq": "XX",
       "gap": 2,
@@ -245,11 +281,11 @@
       "winOddsMax": null
     },
     "伍|袁幸堯": {
-      "seq": "PXPXXXPXWW",
+      "seq": "PPXPXXXPXW",
       "gap": 0,
-      "starts": 28,
+      "starts": 29,
       "wins": 7,
-      "places": 13,
+      "places": 14,
       "winOddsMin": 3.5,
       "winOddsMax": 14.0
     },
@@ -307,19 +343,28 @@
       "winOddsMin": 32.0,
       "winOddsMax": 32.0
     },
+    "伍|黎應揚": {
+      "seq": "P",
+      "gap": 0,
+      "starts": 1,
+      "wins": 0,
+      "places": 1,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "呂|何澤堯": {
-      "seq": "XXXXXXWWPX",
-      "gap": 6,
-      "starts": 34,
+      "seq": "XXXXXXXWWP",
+      "gap": 7,
+      "starts": 35,
       "wins": 4,
       "places": 14,
       "winOddsMin": 3.0,
       "winOddsMax": 15.0
     },
     "呂|周俊樂": {
-      "seq": "WXWWXXXXXX",
-      "gap": 0,
-      "starts": 16,
+      "seq": "XWXWWXXXXX",
+      "gap": 1,
+      "starts": 17,
       "wins": 3,
       "places": 6,
       "winOddsMin": 3.0,
@@ -353,11 +398,11 @@
       "winOddsMax": null
     },
     "呂|希威森": {
-      "seq": "XXXXXXXPXX",
-      "gap": 7,
-      "starts": 12,
+      "seq": "PXXXXXXXPX",
+      "gap": 0,
+      "starts": 13,
       "wins": 0,
-      "places": 1,
+      "places": 2,
       "winOddsMin": null,
       "winOddsMax": null
     },
@@ -497,9 +542,9 @@
       "winOddsMax": 19.0
     },
     "呂|麥文堅": {
-      "seq": "XXX",
-      "gap": 3,
-      "starts": 3,
+      "seq": "XXXX",
+      "gap": 4,
+      "starts": 4,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -605,9 +650,9 @@
       "winOddsMax": null
     },
     "姚|潘頓": {
-      "seq": "WXPPX",
-      "gap": 0,
-      "starts": 5,
+      "seq": "XWXPPX",
+      "gap": 1,
+      "starts": 6,
       "wins": 1,
       "places": 3,
       "winOddsMin": 2.9,
@@ -632,9 +677,9 @@
       "winOddsMax": null
     },
     "姚|艾兆禮": {
-      "seq": "XWXWX",
-      "gap": 1,
-      "starts": 5,
+      "seq": "XXWXWX",
+      "gap": 2,
+      "starts": 6,
       "wins": 2,
       "places": 2,
       "winOddsMin": 5.4,
@@ -704,9 +749,9 @@
       "winOddsMax": null
     },
     "姚|黎應揚": {
-      "seq": "X",
-      "gap": 1,
-      "starts": 1,
+      "seq": "XX",
+      "gap": 2,
+      "starts": 2,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -740,9 +785,9 @@
       "winOddsMax": 10.0
     },
     "巫|奧璇璧": {
-      "seq": "X",
-      "gap": 1,
-      "starts": 1,
+      "seq": "XX",
+      "gap": 2,
+      "starts": 2,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -776,9 +821,9 @@
       "winOddsMax": null
     },
     "巫|梁家俊": {
-      "seq": "XXXXPXXXPX",
-      "gap": 4,
-      "starts": 44,
+      "seq": "XXXXXPXXXP",
+      "gap": 5,
+      "starts": 45,
       "wins": 6,
       "places": 12,
       "winOddsMin": 4.5,
@@ -803,9 +848,9 @@
       "winOddsMax": 5.2
     },
     "巫|班德禮": {
-      "seq": "XXXXXXP",
-      "gap": 6,
-      "starts": 7,
+      "seq": "XXXXXXXP",
+      "gap": 7,
+      "starts": 8,
       "wins": 0,
       "places": 1,
       "winOddsMin": null,
@@ -857,9 +902,9 @@
       "winOddsMax": null
     },
     "巫|霍宏聲": {
-      "seq": "XPWX",
-      "gap": 1,
-      "starts": 4,
+      "seq": "XXPWX",
+      "gap": 2,
+      "starts": 5,
       "wins": 1,
       "places": 2,
       "winOddsMin": 16.0,
@@ -896,6 +941,15 @@
       "seq": "XP",
       "gap": 1,
       "starts": 2,
+      "wins": 0,
+      "places": 1,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "希|何澤堯": {
+      "seq": "P",
+      "gap": 0,
+      "starts": 1,
       "wins": 0,
       "places": 1,
       "winOddsMin": null,
@@ -946,6 +1000,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "希|李慕華": {
+      "seq": "P",
+      "gap": 0,
+      "starts": 1,
+      "wins": 0,
+      "places": 1,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "希|梁家俊": {
       "seq": "XXW",
       "gap": 2,
@@ -983,9 +1046,9 @@
       "winOddsMax": 10.0
     },
     "希|班德禮": {
-      "seq": "XXXXXXPXXX",
-      "gap": 6,
-      "starts": 41,
+      "seq": "XXXXXXXPXX",
+      "gap": 7,
+      "starts": 42,
       "wins": 1,
       "places": 8,
       "winOddsMin": 11.0,
@@ -1018,6 +1081,24 @@
       "winOddsMin": 1.6,
       "winOddsMax": 8.5
     },
+    "希|莫雅": {
+      "seq": "XX",
+      "gap": 2,
+      "starts": 2,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "希|莫雷拉": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "希|蔡明紹": {
       "seq": "X",
       "gap": 1,
@@ -1031,6 +1112,15 @@
       "seq": "XXXXXXX",
       "gap": 7,
       "starts": 7,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "希|金美琪": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -1055,11 +1145,11 @@
       "winOddsMax": null
     },
     "希|麥文堅": {
-      "seq": "X",
-      "gap": 1,
-      "starts": 1,
+      "seq": "PX",
+      "gap": 0,
+      "starts": 2,
       "wins": 0,
-      "places": 0,
+      "places": 1,
       "winOddsMin": null,
       "winOddsMax": null
     },
@@ -1082,9 +1172,9 @@
       "winOddsMax": null
     },
     "廖|周俊樂": {
-      "seq": "XPPWXXXPXX",
-      "gap": 1,
-      "starts": 10,
+      "seq": "XXPPWXXXPX",
+      "gap": 2,
+      "starts": 11,
       "wins": 1,
       "places": 4,
       "winOddsMin": 8.7,
@@ -1109,9 +1199,9 @@
       "winOddsMax": null
     },
     "廖|巴度": {
-      "seq": "XWPXXXWXPX",
-      "gap": 1,
-      "starts": 14,
+      "seq": "XXWPXXXWXP",
+      "gap": 2,
+      "starts": 15,
       "wins": 2,
       "places": 4,
       "winOddsMin": 5.9,
@@ -1145,9 +1235,9 @@
       "winOddsMax": 8.9
     },
     "廖|潘頓": {
-      "seq": "PXWWPXXXXW",
-      "gap": 0,
-      "starts": 19,
+      "seq": "XXPXWWPXXX",
+      "gap": 2,
+      "starts": 21,
       "wins": 4,
       "places": 10,
       "winOddsMin": 2.0,
@@ -1226,9 +1316,9 @@
       "winOddsMax": null
     },
     "徐|奧爾民": {
-      "seq": "WXPXXXX",
-      "gap": 0,
-      "starts": 7,
+      "seq": "XWXPXXXX",
+      "gap": 1,
+      "starts": 8,
       "wins": 1,
       "places": 2,
       "winOddsMin": 88.0,
@@ -1253,13 +1343,22 @@
       "winOddsMax": 32.0
     },
     "徐|巴度": {
-      "seq": "PXWXPPXXXX",
+      "seq": "PWPXWXPPXX",
       "gap": 0,
-      "starts": 15,
-      "wins": 2,
-      "places": 5,
+      "starts": 17,
+      "wins": 3,
+      "places": 7,
       "winOddsMin": 4.2,
       "winOddsMax": 10.0
+    },
+    "徐|布宜學": {
+      "seq": "P",
+      "gap": 0,
+      "starts": 1,
+      "wins": 0,
+      "places": 1,
+      "winOddsMin": null,
+      "winOddsMax": null
     },
     "徐|梁家俊": {
       "seq": "XXXXX",
@@ -1316,9 +1415,9 @@
       "winOddsMax": null
     },
     "徐|紀仁安": {
-      "seq": "PXX",
-      "gap": 0,
-      "starts": 3,
+      "seq": "XPXX",
+      "gap": 1,
+      "starts": 4,
       "wins": 0,
       "places": 1,
       "winOddsMin": null,
@@ -1415,9 +1514,9 @@
       "winOddsMax": null
     },
     "文|奧璇璧": {
-      "seq": "XXXXXXX",
-      "gap": 7,
-      "starts": 7,
+      "seq": "XXXXXXXX",
+      "gap": 8,
+      "starts": 8,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -1442,6 +1541,15 @@
       "winOddsMax": null
     },
     "文|布文": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "文|李慕華": {
       "seq": "X",
       "gap": 1,
       "starts": 1,
@@ -1604,9 +1712,9 @@
       "winOddsMax": 5.4
     },
     "方|周俊樂": {
-      "seq": "X",
-      "gap": 1,
-      "starts": 1,
+      "seq": "XX",
+      "gap": 2,
+      "starts": 2,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -1648,6 +1756,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "方|李慕華": {
+      "seq": "P",
+      "gap": 0,
+      "starts": 1,
+      "wins": 0,
+      "places": 1,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "方|梁家俊": {
       "seq": "XXX",
       "gap": 3,
@@ -1663,6 +1780,15 @@
       "starts": 1,
       "wins": 0,
       "places": 1,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "方|潘頓": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
       "winOddsMin": null,
       "winOddsMax": null
     },
@@ -1702,6 +1828,24 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "方|莫雷拉": {
+      "seq": "XXXXX",
+      "gap": 5,
+      "starts": 5,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "方|蔡明紹": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "方|袁幸堯": {
       "seq": "XX",
       "gap": 2,
@@ -1721,11 +1865,11 @@
       "winOddsMax": 5.0
     },
     "方|麥文堅": {
-      "seq": "WXXWXXXX",
+      "seq": "PXWXXWXXXX",
       "gap": 0,
-      "starts": 8,
+      "starts": 10,
       "wins": 2,
-      "places": 2,
+      "places": 3,
       "winOddsMin": 9.3,
       "winOddsMax": 15.0
     },
@@ -1757,9 +1901,9 @@
       "winOddsMax": null
     },
     "昇|周俊樂": {
-      "seq": "XXX",
-      "gap": 3,
-      "starts": 3,
+      "seq": "XXXX",
+      "gap": 4,
+      "starts": 4,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -1800,6 +1944,15 @@
       "places": 5,
       "winOddsMin": 4.8,
       "winOddsMax": 12.0
+    },
+    "昇|巴米高": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
     },
     "昇|希威森": {
       "seq": "XXXXXXXXPX",
@@ -1901,9 +2054,9 @@
       "winOddsMax": null
     },
     "昇|袁幸堯": {
-      "seq": "P",
-      "gap": 0,
-      "starts": 1,
+      "seq": "XP",
+      "gap": 1,
+      "starts": 2,
       "wins": 0,
       "places": 1,
       "winOddsMin": null,
@@ -1937,13 +2090,22 @@
       "winOddsMax": null
     },
     "昇|麥文堅": {
-      "seq": "PXW",
-      "gap": 0,
-      "starts": 3,
+      "seq": "XPXW",
+      "gap": 1,
+      "starts": 4,
       "wins": 1,
       "places": 2,
       "winOddsMin": 36.0,
       "winOddsMax": 36.0
+    },
+    "昇|麥道朗": {
+      "seq": "W",
+      "gap": 0,
+      "starts": 1,
+      "wins": 1,
+      "places": 1,
+      "winOddsMin": 2.5,
+      "winOddsMax": 2.5
     },
     "昇|黃寶妮": {
       "seq": "XXXXX",
@@ -1991,9 +2153,9 @@
       "winOddsMax": null
     },
     "東|奧璇璧": {
-      "seq": "X",
-      "gap": 1,
-      "starts": 1,
+      "seq": "XX",
+      "gap": 2,
+      "starts": 2,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -2008,10 +2170,28 @@
       "winOddsMin": 10.0,
       "winOddsMax": 10.0
     },
+    "東|布宜學": {
+      "seq": "P",
+      "gap": 0,
+      "starts": 1,
+      "wins": 0,
+      "places": 1,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "東|布文": {
       "seq": "X",
       "gap": 1,
       "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "東|杜苑欣": {
+      "seq": "XX",
+      "gap": 2,
+      "starts": 2,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -2036,11 +2216,11 @@
       "winOddsMax": null
     },
     "東|潘頓": {
-      "seq": "XPWWPXXP",
-      "gap": 1,
-      "starts": 8,
-      "wins": 2,
-      "places": 5,
+      "seq": "WXXPWWPXXP",
+      "gap": 0,
+      "starts": 10,
+      "wins": 3,
+      "places": 6,
       "winOddsMin": 2.5,
       "winOddsMax": 3.0
     },
@@ -2054,9 +2234,9 @@
       "winOddsMax": null
     },
     "東|艾兆禮": {
-      "seq": "XXXPXXXWXX",
-      "gap": 3,
-      "starts": 15,
+      "seq": "XXXXPXXXWX",
+      "gap": 4,
+      "starts": 16,
       "wins": 1,
       "places": 5,
       "winOddsMin": 5.8,
@@ -2216,9 +2396,9 @@
       "winOddsMax": null
     },
     "桂|田泰安": {
-      "seq": "XXXPPPXXXX",
-      "gap": 3,
-      "starts": 45,
+      "seq": "XXXXPPPXXX",
+      "gap": 4,
+      "starts": 46,
       "wins": 1,
       "places": 13,
       "winOddsMin": 40.0,
@@ -2269,10 +2449,19 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "沈|何澤堯": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "沈|周俊樂": {
-      "seq": "XXXXXPWPPX",
-      "gap": 5,
-      "starts": 20,
+      "seq": "XXXXXXPWPP",
+      "gap": 6,
+      "starts": 21,
       "wins": 2,
       "places": 5,
       "winOddsMin": 3.9,
@@ -2333,9 +2522,9 @@
       "winOddsMax": null
     },
     "沈|潘明輝": {
-      "seq": "XXXXXXXPXX",
-      "gap": 7,
-      "starts": 19,
+      "seq": "XXXXXXXXPX",
+      "gap": 8,
+      "starts": 20,
       "wins": 0,
       "places": 1,
       "winOddsMin": null,
@@ -2377,6 +2566,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "沈|莫雅": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "沈|袁幸堯": {
       "seq": "XXXXX",
       "gap": 5,
@@ -2405,9 +2603,9 @@
       "winOddsMax": null
     },
     "沈|麥道朗": {
-      "seq": "PXXXXX",
-      "gap": 0,
-      "starts": 6,
+      "seq": "XPXXXXX",
+      "gap": 1,
+      "starts": 7,
       "wins": 0,
       "places": 1,
       "winOddsMin": null,
@@ -2468,13 +2666,13 @@
       "winOddsMax": null
     },
     "游|希威森": {
-      "seq": "XXXXX",
-      "gap": 5,
-      "starts": 5,
-      "wins": 0,
-      "places": 0,
-      "winOddsMin": null,
-      "winOddsMax": null
+      "seq": "WXXXXX",
+      "gap": 0,
+      "starts": 6,
+      "wins": 1,
+      "places": 1,
+      "winOddsMin": 48.0,
+      "winOddsMax": 48.0
     },
     "游|梁家俊": {
       "seq": "X",
@@ -2513,11 +2711,11 @@
       "winOddsMax": null
     },
     "游|田泰安": {
-      "seq": "XXXPXXXPPX",
-      "gap": 3,
-      "starts": 14,
+      "seq": "PXXXPXXXPP",
+      "gap": 0,
+      "starts": 15,
       "wins": 2,
-      "places": 5,
+      "places": 6,
       "winOddsMin": 8.7,
       "winOddsMax": 8.8
     },
@@ -2539,12 +2737,30 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "游|莫雅": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "游|袁幸堯": {
       "seq": "P",
       "gap": 0,
       "starts": 1,
       "wins": 0,
       "places": 1,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "游|金美琪": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
       "winOddsMin": null,
       "winOddsMax": null
     },
@@ -2567,9 +2783,9 @@
       "winOddsMax": null
     },
     "游|霍宏聲": {
-      "seq": "PXWPXXPXXX",
-      "gap": 0,
-      "starts": 22,
+      "seq": "XPXWPXXPXX",
+      "gap": 1,
+      "starts": 23,
       "wins": 2,
       "places": 7,
       "winOddsMin": 2.7,
@@ -2621,13 +2837,13 @@
       "winOddsMax": null
     },
     "甘|梁家俊": {
-      "seq": "XXXPPPXX",
-      "gap": 3,
-      "starts": 8,
-      "wins": 0,
-      "places": 3,
-      "winOddsMin": null,
-      "winOddsMax": null
+      "seq": "WXXXPPPXX",
+      "gap": 0,
+      "starts": 9,
+      "wins": 1,
+      "places": 4,
+      "winOddsMin": 5.4,
+      "winOddsMax": 5.4
     },
     "甘|楊明綸": {
       "seq": "XX",
@@ -2693,9 +2909,9 @@
       "winOddsMax": null
     },
     "甘|袁幸堯": {
-      "seq": "WX",
-      "gap": 0,
-      "starts": 2,
+      "seq": "XWX",
+      "gap": 1,
+      "starts": 3,
       "wins": 1,
       "places": 1,
       "winOddsMin": 1.3,
@@ -2747,9 +2963,9 @@
       "winOddsMax": null
     },
     "羅|周俊樂": {
-      "seq": "XPXXXXWXWX",
-      "gap": 1,
-      "starts": 15,
+      "seq": "XXPXXXXWXW",
+      "gap": 2,
+      "starts": 16,
       "wins": 2,
       "places": 5,
       "winOddsMin": 9.5,
@@ -2772,6 +2988,15 @@
       "places": 4,
       "winOddsMin": 5.9,
       "winOddsMax": 5.9
+    },
+    "羅|李慕華": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
     },
     "羅|杜苑欣": {
       "seq": "XXW",
@@ -2801,9 +3026,9 @@
       "winOddsMax": null
     },
     "羅|潘明輝": {
-      "seq": "XWXXPXPXPX",
-      "gap": 1,
-      "starts": 30,
+      "seq": "XXWXXPXPXP",
+      "gap": 2,
+      "starts": 31,
       "wins": 2,
       "places": 7,
       "winOddsMin": 7.4,
@@ -2819,9 +3044,9 @@
       "winOddsMax": 6.9
     },
     "羅|班德禮": {
-      "seq": "XXXXXXXXXW",
-      "gap": 9,
-      "starts": 10,
+      "seq": "XXXXXXXXXX",
+      "gap": 10,
+      "starts": 11,
       "wins": 1,
       "places": 1,
       "winOddsMin": 20.0,
@@ -2837,9 +3062,9 @@
       "winOddsMax": 3.5
     },
     "羅|艾兆禮": {
-      "seq": "PXXPXXXXWX",
-      "gap": 0,
-      "starts": 13,
+      "seq": "XPXXPXXXXW",
+      "gap": 1,
+      "starts": 14,
       "wins": 1,
       "places": 3,
       "winOddsMin": 18.0,
@@ -2899,6 +3124,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "羅|麥道朗": {
+      "seq": "PP",
+      "gap": 0,
+      "starts": 2,
+      "wins": 0,
+      "places": 2,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "羅|黃寶妮": {
       "seq": "XXX",
       "gap": 3,
@@ -2909,18 +3143,18 @@
       "winOddsMax": null
     },
     "航|何澤堯": {
-      "seq": "XXXXWXPXXP",
-      "gap": 4,
-      "starts": 16,
+      "seq": "XXXXXWXPXX",
+      "gap": 5,
+      "starts": 17,
       "wins": 1,
       "places": 5,
       "winOddsMin": 4.2,
       "winOddsMax": 4.2
     },
     "航|周俊樂": {
-      "seq": "XXX",
-      "gap": 3,
-      "starts": 3,
+      "seq": "XXXX",
+      "gap": 4,
+      "starts": 4,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -2948,6 +3182,15 @@
       "seq": "XX",
       "gap": 2,
       "starts": 2,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "航|巴米高": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -3097,6 +3340,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "蔡|何澤堯": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "蔡|奧爾民": {
       "seq": "XPXW",
       "gap": 1,
@@ -3143,9 +3395,9 @@
       "winOddsMax": null
     },
     "蔡|楊明綸": {
-      "seq": "XXXXXXX",
-      "gap": 7,
-      "starts": 7,
+      "seq": "XXXXXXXX",
+      "gap": 8,
+      "starts": 8,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -3179,31 +3431,40 @@
       "winOddsMax": null
     },
     "蔡|田泰安": {
-      "seq": "XPWPXXXXXX",
-      "gap": 1,
-      "starts": 11,
+      "seq": "XXPWPXXXXX",
+      "gap": 2,
+      "starts": 12,
       "wins": 1,
       "places": 3,
       "winOddsMin": 30.0,
       "winOddsMax": 30.0
     },
     "蔡|艾兆禮": {
-      "seq": "XXPXPPXXXX",
-      "gap": 2,
-      "starts": 70,
+      "seq": "XXXPXPPXXX",
+      "gap": 3,
+      "starts": 71,
       "wins": 5,
       "places": 15,
       "winOddsMin": 4.4,
       "winOddsMax": 27.0
     },
     "蔡|艾道拿": {
-      "seq": "XPXXXXXWPX",
-      "gap": 1,
-      "starts": 16,
+      "seq": "PXPXXXXXWP",
+      "gap": 0,
+      "starts": 17,
       "wins": 1,
-      "places": 4,
+      "places": 5,
       "winOddsMin": 4.6,
       "winOddsMax": 4.6
+    },
+    "蔡|莫雷拉": {
+      "seq": "XW",
+      "gap": 1,
+      "starts": 2,
+      "wins": 1,
+      "places": 1,
+      "winOddsMin": 4.3,
+      "winOddsMax": 4.3
     },
     "蔡|蔡明紹": {
       "seq": "XXXWXX",
@@ -3260,13 +3521,31 @@
       "winOddsMax": 4.5
     },
     "賀|奧爾民": {
-      "seq": "XXXXXXXXPX",
-      "gap": 8,
-      "starts": 32,
+      "seq": "XXXXXXXXXP",
+      "gap": 9,
+      "starts": 33,
       "wins": 2,
       "places": 10,
       "winOddsMin": 1.9,
       "winOddsMax": 6.2
+    },
+    "賀|奧璇璧": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "賀|巴米高": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
     },
     "賀|潘明輝": {
       "seq": "PXXXPXXXXX",
@@ -3331,6 +3610,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "賀|麥道朗": {
+      "seq": "W",
+      "gap": 0,
+      "starts": 1,
+      "wins": 1,
+      "places": 1,
+      "winOddsMin": 3.7,
+      "winOddsMax": 3.7
+    },
     "賀|黃寶妮": {
       "seq": "XXXXXXXXPP",
       "gap": 8,
@@ -3394,6 +3682,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "賢|巴米高": {
+      "seq": "P",
+      "gap": 0,
+      "starts": 1,
+      "wins": 0,
+      "places": 1,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "賢|杜苑欣": {
       "seq": "P",
       "gap": 0,
@@ -3413,9 +3710,9 @@
       "winOddsMax": null
     },
     "賢|楊明綸": {
-      "seq": "XPXXXPXXXX",
-      "gap": 1,
-      "starts": 19,
+      "seq": "XXPXXXPXXX",
+      "gap": 2,
+      "starts": 20,
       "wins": 1,
       "places": 3,
       "winOddsMin": 38.0,
@@ -3575,11 +3872,11 @@
       "winOddsMax": null
     },
     "鄭|楊明綸": {
-      "seq": "XXXXXXXWXX",
-      "gap": 7,
-      "starts": 21,
+      "seq": "PXXXXXXXWX",
+      "gap": 0,
+      "starts": 22,
       "wins": 3,
-      "places": 4,
+      "places": 5,
       "winOddsMin": 3.1,
       "winOddsMax": 10.0
     },
@@ -3611,11 +3908,20 @@
       "winOddsMax": 8.2
     },
     "鄭|艾道拿": {
-      "seq": "PXP",
+      "seq": "WPXP",
       "gap": 0,
-      "starts": 3,
+      "starts": 4,
+      "wins": 1,
+      "places": 3,
+      "winOddsMin": 3.3,
+      "winOddsMax": 3.3
+    },
+    "鄭|金美琪": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
       "wins": 0,
-      "places": 2,
+      "places": 0,
       "winOddsMin": null,
       "winOddsMax": null
     },
@@ -3637,6 +3943,15 @@
       "winOddsMin": null,
       "winOddsMax": null
     },
+    "鄭|麥文堅": {
+      "seq": "W",
+      "gap": 0,
+      "starts": 1,
+      "wins": 1,
+      "places": 1,
+      "winOddsMin": 5.1,
+      "winOddsMax": 5.1
+    },
     "鄭|黃寶妮": {
       "seq": "PX",
       "gap": 0,
@@ -3647,18 +3962,18 @@
       "winOddsMax": null
     },
     "韋|周俊樂": {
-      "seq": "XXPPX",
-      "gap": 2,
-      "starts": 5,
+      "seq": "XXXPPX",
+      "gap": 3,
+      "starts": 6,
       "wins": 0,
       "places": 2,
       "winOddsMin": null,
       "winOddsMax": null
     },
     "韋|奧爾民": {
-      "seq": "XWXPXX",
-      "gap": 1,
-      "starts": 6,
+      "seq": "XXWXPXX",
+      "gap": 2,
+      "starts": 7,
       "wins": 1,
       "places": 2,
       "winOddsMin": 6.0,
@@ -3691,6 +4006,24 @@
       "winOddsMin": 4.4,
       "winOddsMax": 4.4
     },
+    "韋|巴米高": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "韋|布宜學": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
     "韋|希威森": {
       "seq": "XXXXXXXXXX",
       "gap": 12,
@@ -3701,9 +4034,9 @@
       "winOddsMax": null
     },
     "韋|杜苑欣": {
-      "seq": "PX",
-      "gap": 0,
-      "starts": 2,
+      "seq": "XPX",
+      "gap": 1,
+      "starts": 3,
       "wins": 0,
       "places": 1,
       "winOddsMin": null,
@@ -3755,9 +4088,9 @@
       "winOddsMax": null
     },
     "韋|紀仁安": {
-      "seq": "XX",
-      "gap": 2,
-      "starts": 2,
+      "seq": "XXX",
+      "gap": 3,
+      "starts": 3,
       "wins": 0,
       "places": 0,
       "winOddsMin": null,
@@ -3823,6 +4156,15 @@
       "starts": 10,
       "wins": 0,
       "places": 3,
+      "winOddsMin": null,
+      "winOddsMax": null
+    },
+    "韋|麥道朗": {
+      "seq": "X",
+      "gap": 1,
+      "starts": 1,
+      "wins": 0,
+      "places": 0,
       "winOddsMin": null,
       "winOddsMax": null
     },
