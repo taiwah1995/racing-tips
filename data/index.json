@@ -1,6 +1,22 @@
 {
   "meetings": [
     {
+      "id": "2026-12-13-st",
+      "date": "2026-12-13",
+      "venue": "沙田",
+      "venueCode": "ST",
+      "raceCount": 10,
+      "label": null,
+      "file": "meetings/2026-12-13-st.json",
+      "banker": {
+        "race": 6,
+        "no": 6,
+        "name": "超乎想像",
+        "odds": 4
+      },
+      "bankerPlace": null
+    },
+    {
       "id": "2026-12-09-hv",
       "date": "2026-12-09",
       "venue": "快活谷",
