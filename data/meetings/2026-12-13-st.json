@@ -334,5 +334,12 @@
       "oddsPlace": null
     }
   ],
-  "dailyPicksHint": "(賠率低於2.5只作次選推介)"
+  "dailyPicksHint": "(賠率低於2.5只作次選推介)",
+  "attackHot": {
+    "title": "攻擊熱門 | 高危馬 0 隻 | 中危馬 0 隻",
+    "summary": "高危攻擊馬建議放棄投注 | 中危攻擊馬建議減注50%",
+    "high": [],
+    "watch": [],
+    "disclaimer": "僅供參考 · 非投注建議"
+  }
 }
