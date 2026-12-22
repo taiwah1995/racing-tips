@@ -1,6 +1,22 @@
 {
   "meetings": [
     {
+      "id": "2026-12-23-hv",
+      "date": "2026-12-23",
+      "venue": "快活谷",
+      "venueCode": "HV",
+      "raceCount": 9,
+      "label": null,
+      "file": "meetings/2026-12-23-hv.json",
+      "banker": {
+        "race": 7,
+        "no": 10,
+        "name": "明德輝煌",
+        "odds": 4.0
+      },
+      "bankerPlace": null
+    },
+    {
       "id": "2026-12-20-st",
       "date": "2026-12-20",
       "venue": "沙田",

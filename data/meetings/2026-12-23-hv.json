@@ -1,0 +1,309 @@
+{
+  "id": "2026-12-23-hv",
+  "date": "2026-12-23",
+  "venue": "快活谷",
+  "title": "2026-12-23 快活谷 9場賽事",
+  "venueCode": "HV",
+  "raceCount": 9,
+  "label": null,
+  "tipsTable": [
+    {
+      "race": 1,
+      "class": "五班",
+      "distance": 1650,
+      "first": {
+        "no": 1,
+        "name": "富裕君子",
+        "style": "後",
+        "odds": 5.5
+      },
+      "second": {
+        "no": 9,
+        "name": "銳一",
+        "style": "中",
+        "odds": 4.1
+      },
+      "third": {
+        "no": 12,
+        "name": "威威父子",
+        "style": "中",
+        "odds": 7.8
+      },
+      "dark": {
+        "no": 10,
+        "name": "駟跑得",
+        "style": "中",
+        "odds": 12
+      }
+    },
+    {
+      "race": 2,
+      "class": "四班",
+      "distance": 1650,
+      "first": {
+        "no": 1,
+        "name": "北斗福星",
+        "style": "中",
+        "odds": 3.7
+      },
+      "second": {
+        "no": 7,
+        "name": "頑童",
+        "style": "前",
+        "odds": 9.5
+      },
+      "third": {
+        "no": 12,
+        "name": "總統輝煌",
+        "style": "前",
+        "odds": 8.1
+      },
+      "dark": {
+        "no": 2,
+        "name": "三寶進財",
+        "style": "前",
+        "odds": 21
+      }
+    },
+    {
+      "race": 3,
+      "class": "三班",
+      "distance": 2200,
+      "first": {
+        "no": 12,
+        "name": "捷威",
+        "style": "前",
+        "odds": 3.4
+      },
+      "second": {
+        "no": 2,
+        "name": "好實力",
+        "style": "中",
+        "odds": 5.8
+      },
+      "third": {
+        "no": 10,
+        "name": "幸運威龍",
+        "style": "中",
+        "odds": 7.1
+      },
+      "dark": {
+        "no": 7,
+        "name": "豐辰",
+        "style": "後",
+        "odds": 9.7
+      }
+    },
+    {
+      "race": 4,
+      "class": "四班",
+      "distance": 1200,
+      "first": {
+        "no": 9,
+        "name": "天寶威威",
+        "style": "前",
+        "odds": 4.6
+      },
+      "second": {
+        "no": 1,
+        "name": "首飾悟空",
+        "style": "中",
+        "odds": 6.2
+      },
+      "third": {
+        "no": 12,
+        "name": "快樂共濟",
+        "style": "前",
+        "odds": 5.8
+      },
+      "dark": {
+        "no": 11,
+        "name": "朗日雪峰",
+        "style": "中",
+        "odds": 9.4
+      }
+    },
+    {
+      "race": 5,
+      "class": "四班",
+      "distance": 1650,
+      "first": {
+        "no": 6,
+        "name": "步風雷",
+        "style": "前",
+        "odds": 6.0
+      },
+      "second": {
+        "no": 1,
+        "name": "部族高手",
+        "style": "中",
+        "odds": 5.9
+      },
+      "third": {
+        "no": 5,
+        "name": "有情有義",
+        "style": "中",
+        "odds": 4.2
+      },
+      "dark": {
+        "no": 3,
+        "name": "上浦福旺",
+        "style": "前",
+        "odds": 12
+      }
+    },
+    {
+      "race": 6,
+      "class": "四班",
+      "distance": 1200,
+      "first": {
+        "no": 3,
+        "name": "莊家班",
+        "style": "中",
+        "odds": 3.7
+      },
+      "second": {
+        "no": 7,
+        "name": "有你有我",
+        "style": "後",
+        "odds": 10
+      },
+      "third": {
+        "no": 2,
+        "name": "安康萬里",
+        "style": "放",
+        "odds": 7.1
+      },
+      "dark": {
+        "no": 5,
+        "name": "勝於藍",
+        "style": "前",
+        "odds": 12
+      }
+    },
+    {
+      "race": 7,
+      "class": "三班",
+      "distance": 1200,
+      "first": {
+        "no": 10,
+        "name": "明德輝煌",
+        "style": "中",
+        "odds": 4.0
+      },
+      "second": {
+        "no": 8,
+        "name": "喵喵怪",
+        "style": "前",
+        "odds": 7.1
+      },
+      "third": {
+        "no": 7,
+        "name": "烈焰光芒",
+        "style": "放",
+        "odds": 5.1
+      },
+      "dark": {
+        "no": 1,
+        "name": "勇敢巨星",
+        "style": "中",
+        "odds": 7.3
+      }
+    },
+    {
+      "race": 8,
+      "class": "三班",
+      "distance": 1200,
+      "first": {
+        "no": 2,
+        "name": "粵港資駒",
+        "style": "後",
+        "odds": 3.7
+      },
+      "second": {
+        "no": 4,
+        "name": "利高八斗",
+        "style": "放",
+        "odds": 4.8
+      },
+      "third": {
+        "no": 9,
+        "name": "假面勇士",
+        "style": "中",
+        "odds": 9.2
+      },
+      "dark": {
+        "no": 3,
+        "name": "武明",
+        "style": "後",
+        "odds": 12
+      }
+    },
+    {
+      "race": 9,
+      "class": "二班",
+      "distance": 1650,
+      "first": {
+        "no": 5,
+        "name": "幸運派彩",
+        "style": "中",
+        "odds": 5.3
+      },
+      "second": {
+        "no": 12,
+        "name": "盈好威楓",
+        "style": "前",
+        "odds": 9.6
+      },
+      "third": {
+        "no": 2,
+        "name": "包裝福星",
+        "style": "前",
+        "odds": 13
+      },
+      "dark": {
+        "no": 1,
+        "name": "喜蓮勇感",
+        "style": "放",
+        "odds": 10
+      }
+    }
+  ],
+  "dailyPicks": [
+    {
+      "race": 7,
+      "class": "三班",
+      "distance": 1200,
+      "no": 10,
+      "name": "明德輝煌",
+      "style": "中",
+      "odds": 4.0,
+      "badge": "⭐ 全日心水",
+      "oddsWin": null,
+      "oddsPlace": null
+    },
+    {
+      "race": 8,
+      "class": "三班",
+      "distance": 1200,
+      "no": 2,
+      "name": "粵港資駒",
+      "style": "後",
+      "odds": 3.7,
+      "oddsWin": null,
+      "oddsPlace": null
+    },
+    {
+      "race": 1,
+      "class": "五班",
+      "distance": 1650,
+      "no": 1,
+      "name": "富裕君子",
+      "style": "後",
+      "odds": 5.5,
+      "oddsWin": null,
+      "oddsPlace": null
+    }
+  ],
+  "dailyPicksHint": "(賠率低於2.5只作次選推介)"
+}
