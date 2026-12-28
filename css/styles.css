@@ -1816,3 +1816,62 @@ body {
   font-weight: 700;
   white-space: nowrap;
 }
+
+/* ===== 智穩123 (meeting detail) ===== */
+.zw123-panel {
+  overflow: hidden;
+}
+.zw123-item {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+}
+.zw123-item:last-child {
+  border-bottom: none;
+}
+.zw123-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 2px;
+}
+.zw123-race {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.zw123-main {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.zw123-stake {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--gold);
+  margin-left: 4px;
+}
+.zw123-a12 {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.zw123-reason {
+  margin-top: 4px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.zw123-amount {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--gold-dim);
+}
+#view-detail .zw123-item {
+  padding: 7px 10px;
+}
