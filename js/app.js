@@ -7,7 +7,7 @@
   'use strict';
 
   const DATA_BASE = 'data';
-  const APP_DATA_VERSION = '20261229hvzw123';
+  const APP_DATA_VERSION = '20261229hvpro1';
   /** 馬膽 stake, same convention as the ledger heading: 獨贏 $100 · 位置 $300. */
   const STAKE_WIN = 100;
   const STAKE_PLACE = 300;
@@ -676,7 +676,29 @@
   }
 
   /* ---------- render detail ---------- */
+  /* 完整分析：data/pro/index.json 有列出嘅賽馬日先顯示按鈕 */
+  let proDays = null;
+  async function renderProEntry(meeting) {
+    const old = document.getElementById('pro-entry');
+    if (old) old.remove();
+    try {
+      if (!proDays) {
+        const res = await fetch(dataUrl('pro/index.json'), { cache: 'no-cache' });
+        proDays = res.ok ? (await res.json()).days || [] : [];
+      }
+    } catch (e) { return; }
+    const id = String(meeting.id);
+    if (!proDays.includes(id) || !location.hash.includes(id) || document.getElementById('pro-entry')) return;
+    const link = document.createElement('a');
+    link.id = 'pro-entry';
+    link.className = 'wind-entry';
+    link.href = 'pro/?d=' + encodeURIComponent(id);
+    link.textContent = '📋 完整分析 · 我的選擇';
+    viewDetail.prepend(link);
+  }
+
   function renderDetail(meeting) {
+    renderProEntry(meeting);
     viewHome.hidden = true;
     viewDetail.hidden = false;
     viewWind.hidden = true;
