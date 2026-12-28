@@ -789,5 +789,45 @@
         "pendingAmounts": true
       }
     }
-  }
+  },
+  "zhiwen123": [
+    {
+      "race": 3,
+      "class": "四班",
+      "distance": 1200,
+      "no": 9,
+      "name": "昇龍戰駒",
+      "odds": 3.7,
+      "large": true,
+      "stake": "獨贏＋位置",
+      "amount": null,
+      "reason": "A132 四班1200，高信心＋偏強（clean794 n=71，A1.1 勝率 25.35%／三甲 60.56%）",
+      "a12": {
+        "no": 3,
+        "name": "沙井之友",
+        "odds": 4.1,
+        "stake": "位置",
+        "amount": null
+      }
+    },
+    {
+      "race": 8,
+      "class": "三班",
+      "distance": 1200,
+      "no": 5,
+      "name": "何方來聲",
+      "odds": 2.6,
+      "large": true,
+      "stake": "獨贏＋位置",
+      "amount": null,
+      "reason": "A132 三班1200，高信心＋偏強（clean794 n=37，A1.1 勝率 24.32%／三甲 64.86%）",
+      "a12": {
+        "no": 1,
+        "name": "俏眼光",
+        "odds": 5.9,
+        "stake": "位置",
+        "amount": null
+      }
+    }
+  ]
 }

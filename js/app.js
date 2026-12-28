@@ -7,7 +7,7 @@
   'use strict';
 
   const DATA_BASE = 'data';
-  const APP_DATA_VERSION = '20261229hv';
+  const APP_DATA_VERSION = '20261229hvzw123';
   /** 馬膽 stake, same convention as the ledger heading: 獨贏 $100 · 位置 $300. */
   const STAKE_WIN = 100;
   const STAKE_PLACE = 300;
@@ -623,11 +623,11 @@
 
   /**
    * Tail of the meeting page, after the two static panels:
-   * 攻擊馬 → 生蟲落飛 → 投注策略. Re-appending keeps a late flying
+   * 攻擊馬 → 智穩123 → 生蟲落飛 → 投注策略. Re-appending keeps a late flying
    * sheet from landing under the strategy panel.
    */
   function orderMeetingTail() {
-    ['attack-hot', 'meeting-flying', 'bet-strategy-panel'].forEach((id) => {
+    ['attack-hot', 'zhiwen123', 'meeting-flying', 'bet-strategy-panel'].forEach((id) => {
       const el = document.getElementById(id);
       if (el && el.parentElement === viewDetail) viewDetail.appendChild(el);
     });
@@ -806,6 +806,7 @@
     });
 
     renderAttackHot(meeting);
+    renderZhiwen123(meeting);
     renderBetStrategyPanel(meeting);
     renderMeetingFlying(meeting);
     orderMeetingTail();
@@ -934,6 +935,76 @@
       attackRowsHtml(groups) +
       note +
       '<p class="panel-hint">' + escapeHtml(disclaimer) + '</p>';
+  }
+
+  function zhiwen123OddsText(odds) {
+    if (odds == null || odds === '') return '';
+    const n = Number(odds);
+    if (!Number.isFinite(n)) return String(odds);
+    const rounded = Math.round(n * 10) / 10;
+    return Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1);
+  }
+
+  function zhiwen123AmountHtml(amount) {
+    if (amount == null || amount === '') return '';
+    return ' <span class="zw123-amount">' + escapeHtml(String(amount)) + '</span>';
+  }
+
+  function zhiwen123HorseBits(no, name, odds) {
+    const oddsText = zhiwen123OddsText(odds);
+    const oddsHtml = oddsText ? ' (' + escapeHtml(oddsText) + ')' : '';
+    return '#' + escapeHtml(no == null ? '' : String(no)) + ' ' +
+      escapeHtml(name || '') + oddsHtml;
+  }
+
+  function zhiwen123ItemHtml(item) {
+    const clsDist = String(item.class || '') + (item.distance != null && item.distance !== '' ? String(item.distance) : '');
+    const raceLine = '第' + escapeHtml(item.race == null ? '' : String(item.race)) + '場' +
+      (clsDist ? ' ' + escapeHtml(clsDist) : '');
+    const stake = item.stake != null && String(item.stake) !== ''
+      ? ' <span class="zw123-stake">' + escapeHtml(String(item.stake)) + '</span>'
+      : '';
+    let a12Html = '';
+    if (item.a12 && typeof item.a12 === 'object') {
+      const a12Stake = item.a12.stake != null && String(item.a12.stake) !== ''
+        ? ' ' + escapeHtml(String(item.a12.stake))
+        : '';
+      a12Html = '<div class="zw123-a12">配腳：' +
+        zhiwen123HorseBits(item.a12.no, item.a12.name, item.a12.odds) +
+        a12Stake + zhiwen123AmountHtml(item.a12.amount) + '</div>';
+    }
+    const reason = item.reason != null && String(item.reason) !== ''
+      ? '<p class="zw123-reason">' + escapeHtml(String(item.reason)) + '</p>'
+      : '';
+    return '<article class="zw123-item">' +
+      '<div class="zw123-head">' +
+        '<span class="zw123-race">' + raceLine + '</span>' +
+      '</div>' +
+      '<div class="zw123-main">' + zhiwen123HorseBits(item.no, item.name, item.odds) +
+        stake + zhiwen123AmountHtml(item.amount) + '</div>' +
+      a12Html +
+      reason +
+      '</article>';
+  }
+
+  /** 智穩123. Absent unless at least one item has large === true. */
+  function renderZhiwen123(meeting) {
+    const existing = document.getElementById('zhiwen123');
+    const items = meeting && Array.isArray(meeting.zhiwen123)
+      ? meeting.zhiwen123.filter((item) => item && typeof item === 'object' && item.large === true)
+      : [];
+    if (!items.length) {
+      if (existing) existing.remove();
+      return '';
+    }
+    const el = existing || document.createElement('section');
+    el.id = 'zhiwen123';
+    el.className = 'panel zw123-panel';
+    el.innerHTML =
+      panelTitleHtml('🌟 智穩123', meeting && meeting.date) +
+      items.map(zhiwen123ItemHtml).join('');
+    if (!existing) viewDetail.appendChild(el);
+    return el.outerHTML;
   }
 
   /* ---------- 收風 dashboard (live Google Sheet, nothing stored) ---------- */
