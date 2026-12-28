@@ -1,6 +1,22 @@
 {
   "meetings": [
     {
+      "id": "2026-12-29-hv",
+      "date": "2026-12-29",
+      "venue": "快活谷",
+      "venueCode": "HV",
+      "raceCount": 9,
+      "label": null,
+      "file": "meetings/2026-12-29-hv.json",
+      "banker": {
+        "race": 2,
+        "no": 1,
+        "name": "焦點",
+        "odds": 3.4
+      },
+      "bankerPlace": null
+    },
+    {
       "id": "2026-12-26-st",
       "date": "2026-12-26",
       "venue": "沙田",
