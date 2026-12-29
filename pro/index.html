@@ -177,7 +177,7 @@ main{padding-block:18px 28px}
 .nt{display:none;padding:0 10px 10px;background:var(--panel);border-radius:0 0 12px 12px;margin-top:-6px;position:relative}
 .on.nt{display:block}.nt input{width:100%;min-height:44px;font:400 16px/1.3 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1.500px solid var(--mc);border-radius:8px;padding:0 12px}
 .pk .stp,.pk .nt{grid-column:1/-1;margin:4px -48px 0 0;padding:0}
-.nt .news{min-height:44px;padding:10px 12px;background:var(--bg);border:1.500px solid var(--mc);border-radius:8px;color:#7cb3ff}:root[data-mode=light] .nt .news{color:#1d4ed8}
+.news{grid-column:1/-1;margin:6px -40px 0 1px;text-align:left;cursor:auto;min-height:44px;padding:10px 12px;background:var(--bg);border:1.500px solid var(--mc);border-radius:8px;color:#7cb3ff}:root[data-mode=light] .news{color:#1d4ed8}.pk .news{margin:0 -48px 0 0}
 .big a[data-fc]::before,.big a[data-fd]::after,.abg a[data-fc]::before,.abg a[data-fd]::after{content:"";position:absolute;top:4px;width:10px;height:10px;border-radius:50%;background:var(--mc);left:4px}
 .big a[data-fd]::after,.abg a[data-fd]::after{background:var(--md);left:auto;right:4px}.abg a{position:relative}
 .sw.c{background:var(--mc)}.sw.d{background:var(--md)}
@@ -287,9 +287,9 @@ const abk=h=>{const m=/^A(\d+)\.(\d+)$/.exec(h.ab||'');return m?m[1]*100+ +m[2]:
 const MK={a:'首選',b:'腳',c:'備註',d:'關注'};
 const TK='<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12.500l5 5 10-11"/></svg></i>';
 const news=h=>typeof h.publicNote==='string'?h.publicNote:'';
-const newsBtn=(r,h)=>`<button class="fl" type="button" data-p="${r.no}-${h.no}" ${news(h)?'aria-expanded="false"':'aria-disabled="true"'} aria-label="${E(h.name)}馬房消息"><i>${news(h)?'✅':''}</i>馬房消息</button>`;
-const strip=(r,h)=>`<span class="stp">${abt(h)}${newsBtn(r,h)}${['c','d'].map(k=>`<button class="fl ${k}" type="button" data-f="${r.no}-${h.no}" aria-pressed="false" aria-label="${E(h.name)}${MK[k]}">${TK}${MK[k]}</button>`).join('')}</span>`;
-const noteBox=(r,h)=>`${news(h)?`<div class="nt" data-p="${r.no}-${h.no}"><div class="news sm">${E(news(h))}</div></div>`:''}<div class="nt" data-t="${r.no}-${h.no}"><input id="note-${r.no}-${h.no}" maxlength="200" placeholder="寫低${E(h.name)}嘅備註" aria-label="${E(h.name)}備註"></div>`;
+const newsBtn=(r,h)=>`<button class="fl" type="button" data-p="${r.no}-${h.no}" aria-disabled="true" aria-label="${E(h.name)}馬房消息"><i>${news(h)?'✅':''}</i>馬房消息</button>`;
+const strip=(r,h)=>`<span class="stp">${abt(h)}${newsBtn(r,h)}${['c','d'].map(k=>`<button class="fl ${k}" type="button" data-f="${r.no}-${h.no}" aria-pressed="false" aria-label="${E(h.name)}${MK[k]}">${TK}${MK[k]}</button>`).join('')}</span>${news(h)?`<span class="news sm">${E(news(h))}</span>`:''}`;
+const noteBox=(r,h)=>`<div class="nt" data-t="${r.no}-${h.no}"><input id="note-${r.no}-${h.no}" maxlength="200" placeholder="寫低${E(h.name)}嘅備註" aria-label="${E(h.name)}備註"></div>`;
 const tick=(r,h)=>`<button class="tk" type="button" ${id(r,h)} data-n="${E(h.name)}"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12.500l5 5 10-11"/></svg></i></button>`;
 const race=n=>D.races.find(r=>r.no===+n), horse=(r,n)=>r?.runners.find(h=>h.no===+n);
 const start=r=>Date.parse(`${D.date}T${r.time}:00+08:00`);
@@ -395,7 +395,6 @@ if(!['s','m','l'].includes(pref.fs))pref.fs='m';
 const fill=x=>({at:x.at||0,m:{...x.m},f:{...x.f},n:{...x.n}});S=fill(S);
 const COL=['#e5384a','#ff8a00','#f2c200','#12a150','#00a5b5','#2f7df0','#8b4ae0','#ec4899'];
 const ink=c=>{const v=[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)/255).map(x=>x<=.04?x/12.92:((x+.055)/1.055)**2.4);return .2126*v[0]+.7152*v[1]+.0722*v[2]>.36?'#101418':'#fff'};
-const OPEN=new Set();
 const has=(i,k)=>k<'c'?S.m[i]===k:(S.f[i]||'').includes(k), mine=(r,k)=>r.runners.filter(h=>has(r.no+'-'+h.no,k)), ABCD=['a','b','c','d'];
 function paint(){
   const R=document.documentElement;R.dataset.mode=pref.theme;$('modet').textContent=pref.theme==='light'?'深色':'淺色';$('mode').setAttribute('aria-label',pref.theme==='light'?'轉深色版':'轉淺色版');
@@ -404,8 +403,6 @@ function paint(){
   document.querySelectorAll('[data-h]').forEach(e=>{const v=S.m[e.dataset.h];v?e.dataset.mk=v:delete e.dataset.mk;if(e.classList.contains('tk'))e.setAttribute('aria-label',`${e.dataset.n}：${v?'已揀'+MK[v]:'未揀'}。撳一下轉做${v==='a'?'腳':v==='b'?'取消':'首選'}`)});
   document.querySelectorAll('a[data-h]').forEach(e=>{for(const k of ['c','d'])e.toggleAttribute('data-f'+k,has(e.dataset.h,k))});
   document.querySelectorAll('.fl[data-f]').forEach(e=>{const o=has(e.dataset.f,e.classList.contains('c')?'c':'d');e.classList.toggle('on',o);e.setAttribute('aria-pressed',o)});
-  document.querySelectorAll('.fl[aria-expanded]').forEach(e=>e.setAttribute('aria-expanded',OPEN.has(e.dataset.p)));
-  document.querySelectorAll('.nt[data-p]').forEach(e=>e.classList.toggle('on',OPEN.has(e.dataset.p)));
   document.querySelectorAll('.nt[data-t]').forEach(e=>{e.classList.toggle('on',has(e.dataset.t,'c'));const i=e.firstElementChild;if(i!==document.activeElement)i.value=S.n[e.dataset.t]||''});
   const r=race((location.hash.match(/^#r(\d+)/)||[])[1]),me=$('me');
   if(me&&r){const p=ABCD.map(k=>[k,mine(r,k)]).filter(x=>x[1].length);me.innerHTML=p.length?p.map(([k,h])=>`<span class="sw ${k}"></span>${MK[k]} <b>${h.map(x=>x.no+' '+E(x.name)).join('、')}</b>`).join(''):'<span class="dim sm">右邊個格：撳一下揀首選，再撳轉做腳，三撳取消。</span>'}
@@ -417,9 +414,9 @@ function vMine(){
   return `<h2>我的選擇</h2><p class="dim sm">${n?`共${R.length}場、${n}匹。撳馬名睇分析，撳個格轉首選、腳或者取消。`:'仲未揀馬。去「逐場分析」，撳馬名右邊個格：撳一下揀首選，再撳轉做腳，三撳取消；下面仲有備註同關注可以剔。'}</p>${R.map(([r,hs])=>`<h3 class="day">第${r.no}場 <span class="dim sm">${E(r.time)}・${E(r.cls)} ${r.dist}米</span></h3><div class="pks">${hs.map(h=>`<div class="pk" ${id(r,h)}><span class="n no">${h.no}</span>${sk(h)}<a href="${link(r,h)}"><strong>${E(h.name)}</strong><br><span class="dim sm">${E(h.jockey)}${claim(h)}・${h.draw?h.draw+'檔':''}</span></a><span class="n wn">${O(h.win)}</span>${tick(r,h)}${strip(r,h)}${noteBox(r,h)}</div>`).join('')}</div>`).join('')}${n?`<div class="row"><button class="btn" type="button" id="copy">複製文字</button><button class="btn" type="button" id="clear">清除全部</button></div>`:''}<div class="pick">${ABCD.map(pal).join('')}</div>`;
 }
 addEventListener('click',e=>{
-  const t=e.target.closest?.('.tk,.fl,[data-s],[data-c],[data-fz],#mode,#copy,#clear');if(!t)return;
+  const t=e.target.closest?.('.tk,.fl,.news,[data-s],[data-c],[data-fz],#mode,#copy,#clear');if(!t)return;
   if(t.classList.contains('tk')){const k=t.dataset.h,v=S.m[k];v==='b'?delete S.m[k]:S.m[k]=v?'b':'a';save()}
-  else if(t.dataset.p){e.preventDefault();const i=t.dataset.p;if(t.hasAttribute('aria-expanded')){OPEN.has(i)?OPEN.delete(i):OPEN.add(i);paint()}}
+  else if(t.dataset.p||t.classList.contains('news'))e.preventDefault();
   else if(t.classList.contains('fl')){e.preventDefault();const i=t.dataset.f,k=t.classList.contains('c')?'c':'d',o=has(i,k),x=(S.f[i]||'').replace(k,'')+(o?'':k);x?S.f[i]=x:delete S.f[i];save()}
   else if(t.dataset.s){pref.sort=t.dataset.s;const y=scrollY;setPref();show();scrollTo(0,y)}
   else if(t.dataset.c){pref[t.dataset.c[0]]=t.dataset.c.slice(1);setPref();$('view').querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',pref[b.dataset.c[0]]===b.dataset.c.slice(1)))}
