@@ -170,13 +170,14 @@ main{padding-block:18px 28px}
 /* 備註、關注 */
 .stp{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;margin:4px -40px -6px 0}
 .fl{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 6px;border:0;background:none;color:var(--dim);font:700 14px/1 inherit;font-family:inherit;cursor:pointer}
-.fl i{display:grid;place-items:center;width:24px;height:24px;border-radius:6px;border:2px solid var(--non);background:var(--bg)}
+.fl i{display:grid;place-items:center;font-style:normal;width:24px;height:24px;border-radius:6px;border:2px solid var(--non);background:var(--bg)}
 .fl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:3.400;stroke-linecap:round;stroke-linejoin:round;opacity:0}
 .fl.on{color:var(--ink)}.fl.on i{background:var(--q);border-color:var(--q);color:var(--qo)}.fl.on svg{opacity:1}
 .fl.c{--q:var(--mc);--qo:var(--mco)}.fl.d{--q:var(--md);--qo:var(--mdo)}
 .nt{display:none;padding:0 10px 10px;background:var(--panel);border-radius:0 0 12px 12px;margin-top:-6px;position:relative}
 .on.nt{display:block}.nt input{width:100%;min-height:44px;font:400 16px/1.3 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1.500px solid var(--mc);border-radius:8px;padding:0 12px}
 .pk .stp,.pk .nt{grid-column:1/-1;margin:4px -48px 0 0;padding:0}
+.nt .news{min-height:44px;padding:10px 12px;background:var(--bg);border:1.500px solid var(--mc);border-radius:8px;color:#7cb3ff}:root[data-mode=light] .nt .news{color:#1d4ed8}
 .big a[data-fc]::before,.big a[data-fd]::after,.abg a[data-fc]::before,.abg a[data-fd]::after{content:"";position:absolute;top:4px;width:10px;height:10px;border-radius:50%;background:var(--mc);left:4px}
 .big a[data-fd]::after,.abg a[data-fd]::after{background:var(--md);left:auto;right:4px}.abg a{position:relative}
 .sw.c{background:var(--mc)}.sw.d{background:var(--md)}
@@ -285,8 +286,10 @@ const abt=h=>h.ab?`<span class="ab g${E(h.ab[1])} n${E(h.ab.split('.')[1])}">${E
 const abk=h=>{const m=/^A(\d+)\.(\d+)$/.exec(h.ab||'');return m?m[1]*100+ +m[2]:9999};
 const MK={a:'首選',b:'腳',c:'備註',d:'關注'};
 const TK='<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12.500l5 5 10-11"/></svg></i>';
-const strip=(r,h)=>`<span class="stp">${abt(h)}${['c','d'].map(k=>`<button class="fl ${k}" type="button" data-f="${r.no}-${h.no}" aria-pressed="false" aria-label="${E(h.name)}${MK[k]}">${TK}${MK[k]}</button>`).join('')}</span>`;
-const noteBox=(r,h)=>`<div class="nt" data-t="${r.no}-${h.no}"><input id="note-${r.no}-${h.no}" maxlength="200" placeholder="寫低${E(h.name)}嘅備註" aria-label="${E(h.name)}備註"></div>`;
+const news=h=>typeof h.publicNote==='string'?h.publicNote:'';
+const newsBtn=(r,h)=>`<button class="fl" type="button" data-p="${r.no}-${h.no}" ${news(h)?'aria-expanded="false"':'aria-disabled="true"'} aria-label="${E(h.name)}馬房消息"><i>${news(h)?'✅':''}</i>馬房消息</button>`;
+const strip=(r,h)=>`<span class="stp">${abt(h)}${newsBtn(r,h)}${['c','d'].map(k=>`<button class="fl ${k}" type="button" data-f="${r.no}-${h.no}" aria-pressed="false" aria-label="${E(h.name)}${MK[k]}">${TK}${MK[k]}</button>`).join('')}</span>`;
+const noteBox=(r,h)=>`${news(h)?`<div class="nt" data-p="${r.no}-${h.no}"><div class="news sm">${E(news(h))}</div></div>`:''}<div class="nt" data-t="${r.no}-${h.no}"><input id="note-${r.no}-${h.no}" maxlength="200" placeholder="寫低${E(h.name)}嘅備註" aria-label="${E(h.name)}備註"></div>`;
 const tick=(r,h)=>`<button class="tk" type="button" ${id(r,h)} data-n="${E(h.name)}"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12.500l5 5 10-11"/></svg></i></button>`;
 const race=n=>D.races.find(r=>r.no===+n), horse=(r,n)=>r?.runners.find(h=>h.no===+n);
 const start=r=>Date.parse(`${D.date}T${r.time}:00+08:00`);
@@ -347,7 +350,7 @@ function vHorse(r,h,open){
   const j=(D.jockeys||[]).find(x=>x.name===h.jockey), g=h.jt;
   const cmp=meters(r,h);
   const f=[h.wt&&`負磅 ${N(h.wt)}${h.claim?`，減後 ${N(h.wt-h.claim)}`:''}`,h.rtg&&`馬匹評分 ${N(h.rtg)}`,g&&`騎練兩季 ${N(g[0])} 仗${g[0]?`，上名 ${N(P(g[2],g[0]))}`:'，未合作過'}`,j&&`${E(h.jockey)}今季 ${N(j.w)} 冠 / ${N(j.rides)} 仗，上名 ${N(P(j.w+j.s+j.t,j.rides))}`].filter(Boolean).map(x=>`<div>${x}</div>`).join('');
-  return `<div class="hw" ${id(r,h)}><details class="hs ${cls(h)}" id="h${h.no}" ${open?'open':''}><summary><span class="ns"><span class="n no">${h.no}</span>${sk(h)}</span><span class="nm"><strong>${E(h.name)}</strong><small>${E(h.jockey)}${claim(h)}</small><small>${E(h.trainer)}</small></span><span class="n sc" style="--s:${Math.max(0,Math.min(100,((h.score||40)-56)*2.9))}%">${h.score??'–'}</span><span class="st">${E(h.style||'–')}<span class="n">${h.draw?h.draw+'檔':'–'}</span></span><span class="n wn">${O(h.win)}</span><span class="n pl">${O(h.place)}</span><span class="ln">${h.pick?`<b>${PK[h.pick]}</b>`:''}${E(h.line)}</span>${strip(r,h)}</summary><div class="bd">${h.pros?`<div class="a"><h4>贏面</h4>${E(h.pros)}</div>`:''}${h.risk?`<div class="b"><h4>風險</h4>${E(h.risk)}</div>`:''}${h.value?`<div class="c"><h4>值博率</h4>${E(h.value)}</div>`:''}${typeof h.publicNote==='string'&&h.publicNote?`<div class="pubnote"><h4>備註</h4>${E(h.publicNote)}</div>`:''}${cmp}${f?`<div class="facts">${f}</div>`:''}<a class="dim sm" href="#jockeys" data-j="${E(h.jockey)}">睇${E(h.jockey)}全日坐騎 →</a></div></details>${tick(r,h)}${noteBox(r,h)}</div>`;
+  return `<div class="hw" ${id(r,h)}><details class="hs ${cls(h)}" id="h${h.no}" ${open?'open':''}><summary><span class="ns"><span class="n no">${h.no}</span>${sk(h)}</span><span class="nm"><strong>${E(h.name)}</strong><small>${E(h.jockey)}${claim(h)}</small><small>${E(h.trainer)}</small></span><span class="n sc" style="--s:${Math.max(0,Math.min(100,((h.score||40)-56)*2.9))}%">${h.score??'–'}</span><span class="st">${E(h.style||'–')}<span class="n">${h.draw?h.draw+'檔':'–'}</span></span><span class="n wn">${O(h.win)}</span><span class="n pl">${O(h.place)}</span><span class="ln">${h.pick?`<b>${PK[h.pick]}</b>`:''}${E(h.line)}</span>${strip(r,h)}</summary><div class="bd">${h.pros?`<div class="a"><h4>贏面</h4>${E(h.pros)}</div>`:''}${h.risk?`<div class="b"><h4>風險</h4>${E(h.risk)}</div>`:''}${h.value?`<div class="c"><h4>值博率</h4>${E(h.value)}</div>`:''}${cmp}${f?`<div class="facts">${f}</div>`:''}<a class="dim sm" href="#jockeys" data-j="${E(h.jockey)}">睇${E(h.jockey)}全日坐騎 →</a></div></details>${tick(r,h)}${noteBox(r,h)}</div>`;
 }
 const plan=(r,t)=>{const b=r.bets||{};return `<section class="plan"><h2>${t}</h2><dl>${[['獨贏/位置',b.wp],['連贏/位置Q',b.q],['四連環',b.f4]].filter(x=>x[1]).map(x=>`<dt>${x[0]}</dt><dd>${E(x[1])}</dd>`).join('')}</dl>${b.note?`<p>${E(b.note)}</p>`:''}</section>`};
 const ord=(r,g)=>r.groups?.[g]?`組序 ${r.groups[g]}`:'';
@@ -392,6 +395,7 @@ if(!['s','m','l'].includes(pref.fs))pref.fs='m';
 const fill=x=>({at:x.at||0,m:{...x.m},f:{...x.f},n:{...x.n}});S=fill(S);
 const COL=['#e5384a','#ff8a00','#f2c200','#12a150','#00a5b5','#2f7df0','#8b4ae0','#ec4899'];
 const ink=c=>{const v=[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)/255).map(x=>x<=.04?x/12.92:((x+.055)/1.055)**2.4);return .2126*v[0]+.7152*v[1]+.0722*v[2]>.36?'#101418':'#fff'};
+const OPEN=new Set();
 const has=(i,k)=>k<'c'?S.m[i]===k:(S.f[i]||'').includes(k), mine=(r,k)=>r.runners.filter(h=>has(r.no+'-'+h.no,k)), ABCD=['a','b','c','d'];
 function paint(){
   const R=document.documentElement;R.dataset.mode=pref.theme;$('modet').textContent=pref.theme==='light'?'深色':'淺色';$('mode').setAttribute('aria-label',pref.theme==='light'?'轉深色版':'轉淺色版');
@@ -399,8 +403,10 @@ function paint(){
   for(const k of ABCD){R.style.setProperty('--m'+k,pref[k]);R.style.setProperty('--m'+k+'o',ink(pref[k]))}
   document.querySelectorAll('[data-h]').forEach(e=>{const v=S.m[e.dataset.h];v?e.dataset.mk=v:delete e.dataset.mk;if(e.classList.contains('tk'))e.setAttribute('aria-label',`${e.dataset.n}：${v?'已揀'+MK[v]:'未揀'}。撳一下轉做${v==='a'?'腳':v==='b'?'取消':'首選'}`)});
   document.querySelectorAll('a[data-h]').forEach(e=>{for(const k of ['c','d'])e.toggleAttribute('data-f'+k,has(e.dataset.h,k))});
-  document.querySelectorAll('.fl').forEach(e=>{const o=has(e.dataset.f,e.classList.contains('c')?'c':'d');e.classList.toggle('on',o);e.setAttribute('aria-pressed',o)});
-  document.querySelectorAll('.nt').forEach(e=>{e.classList.toggle('on',has(e.dataset.t,'c'));const i=e.firstElementChild;if(i!==document.activeElement)i.value=S.n[e.dataset.t]||''});
+  document.querySelectorAll('.fl[data-f]').forEach(e=>{const o=has(e.dataset.f,e.classList.contains('c')?'c':'d');e.classList.toggle('on',o);e.setAttribute('aria-pressed',o)});
+  document.querySelectorAll('.fl[aria-expanded]').forEach(e=>e.setAttribute('aria-expanded',OPEN.has(e.dataset.p)));
+  document.querySelectorAll('.nt[data-p]').forEach(e=>e.classList.toggle('on',OPEN.has(e.dataset.p)));
+  document.querySelectorAll('.nt[data-t]').forEach(e=>{e.classList.toggle('on',has(e.dataset.t,'c'));const i=e.firstElementChild;if(i!==document.activeElement)i.value=S.n[e.dataset.t]||''});
   const r=race((location.hash.match(/^#r(\d+)/)||[])[1]),me=$('me');
   if(me&&r){const p=ABCD.map(k=>[k,mine(r,k)]).filter(x=>x[1].length);me.innerHTML=p.length?p.map(([k,h])=>`<span class="sw ${k}"></span>${MK[k]} <b>${h.map(x=>x.no+' '+E(x.name)).join('、')}</b>`).join(''):'<span class="dim sm">右邊個格：撳一下揀首選，再撳轉做腳，三撳取消。</span>'}
 }
@@ -413,6 +419,7 @@ function vMine(){
 addEventListener('click',e=>{
   const t=e.target.closest?.('.tk,.fl,[data-s],[data-c],[data-fz],#mode,#copy,#clear');if(!t)return;
   if(t.classList.contains('tk')){const k=t.dataset.h,v=S.m[k];v==='b'?delete S.m[k]:S.m[k]=v?'b':'a';save()}
+  else if(t.dataset.p){e.preventDefault();const i=t.dataset.p;if(t.hasAttribute('aria-expanded')){OPEN.has(i)?OPEN.delete(i):OPEN.add(i);paint()}}
   else if(t.classList.contains('fl')){e.preventDefault();const i=t.dataset.f,k=t.classList.contains('c')?'c':'d',o=has(i,k),x=(S.f[i]||'').replace(k,'')+(o?'':k);x?S.f[i]=x:delete S.f[i];save()}
   else if(t.dataset.s){pref.sort=t.dataset.s;const y=scrollY;setPref();show();scrollTo(0,y)}
   else if(t.dataset.c){pref[t.dataset.c[0]]=t.dataset.c.slice(1);setPref();$('view').querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',pref[b.dataset.c[0]]===b.dataset.c.slice(1)))}
