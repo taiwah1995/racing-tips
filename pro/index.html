@@ -222,7 +222,7 @@ main{padding-block:18px 28px}
 .jk .bar{height:7px;border-radius:4px;background:var(--track);margin:6px 0 11px;overflow:hidden}.jk .bar::before{content:"";display:block;height:100%;width:var(--w);background:var(--fill)}
 .mt{display:flex;flex-wrap:wrap;gap:7px}.mt a{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:2px 10px;border-radius:8px;background:var(--chip);font-size:calc(14px*var(--fs));color:var(--ink2)}.mt .silk{width:18px;height:22px}.mt a[data-mk]::after{content:"我揀首選";background:var(--m);color:var(--mo);border-radius:5px;padding:2px 6px;font-size:calc(13px*var(--fs));font-weight:700;line-height:1.3}.mt a[data-mk=b]::after{content:"我揀腳"}.mt a.k{background:transparent;box-shadow:inset 0 0 0 1.500px var(--c);color:var(--c);font-weight:700}.mt .n{font-size:calc(16px*var(--fs))}
 .pls{display:grid;gap:12px;margin-top:12px}
-.val a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:11px 0;border-bottom:1px solid var(--line)}.val .up{font-size:calc(25px*var(--fs));line-height:1;color:var(--one)}.val .mtr{grid-column:1/-1;margin-top:4px}.val.pls{gap:0 36px;margin-top:4px}
+.pzw-item{margin-top:12px;overflow-wrap:anywhere}.pzw-race{font-size:calc(15px*var(--fs));font-weight:700}.pzw-main{color:var(--one);font-weight:700;line-height:1.4}.pzw-stake{color:var(--gold);font-size:calc(14px*var(--fs));margin-left:4px}.pzw-a12{margin-top:4px;color:var(--ink2);font-size:calc(15px*var(--fs));font-weight:700}.plan .pzw-reason{margin-top:4px;color:var(--dim);font-size:calc(14px*var(--fs));line-height:1.45}.pzw-amount{color:var(--gold);font-size:calc(14px*var(--fs))}.pzw-updated{font-weight:400;margin-left:4px}
 footer{border-top:1px solid var(--line);padding-block:18px 8px;font-size:calc(14px*var(--fs));line-height:1.65;color:var(--dim)}
 /* 呢幾個掣嘅 font 簡寫無效，一直用緊瀏覽器預設字（13.333px）；「大」照舊唔郁 */
 :root:not([data-fs=l]) :is(.fl,.seg button,.btn,.tk,.nt input){font-size:calc(13.333px*var(--fs))}
@@ -378,17 +378,34 @@ function vJockeys(){
 }
 
 /* 策略 */
-let mode='t';
-function vVal(){
-  const pl=mode==='t';
-  const V=D.races.filter(r=>!pl||placed(r)).flatMap(r=>r.runners.filter(h=>h.pick).map(h=>{const e=odds(r).est[h.no]?.[mode],v=pl?h.place:h.win;return e!=null&&v?{r,h,x:e-100/v,d:Math.round(e)-Math.round(100/v)}:0})).filter(x=>x&&x.d>=(pl?3:2)).sort((a,b)=>b.d-a.d||b.x-a.x).slice(0,8);
-  const cv=D.races.filter(r=>odds(r).conv).map(r=>r.no);
-  return `<div class="seg" role="group" aria-label="值博榜計法"><button type="button" data-m="t" aria-pressed="${pl}">位置（入三甲）</button><button type="button" data-m="w" aria-pressed="${!pl}">獨贏</button></div><p class="dim sm">${pl?'我估入三甲機會，高過位置賠率回本線最多嘅重心馬。':'我估贏馬機會，高過獨贏賠率回本線最多嘅重心馬。'}白線係回本線，綠色條過到線先算抵。</p><div class="val pls">${V.map(({r,h,d})=>`<a href="${link(r,h)}"><span>第${r.no}場 <strong>${h.no} ${E(h.name)}</strong> <span class="dim sm">${pl?`位置${O(h.place)}・獨贏${O(h.win)}`:`獨贏${O(h.win)}・位置${O(h.place)}`}</span></span><span class="n up">+${d}</span>${meters(r,h)}</a>`).join('')||'<p>今日冇重心馬高過回本線。</p>'}</div>${cv.length?`<p class="dim sm" style="margin-top:10px">第${cv.join('、')}場分析主要寫入前四機會，入三甲同贏馬機會係按全場賠率比例換算。</p>`:''}`;
+let zwM=null;
+const zwReady=(async()=>{try{const r=await fetch('../data/meetings/'+ID+'.json',{cache:'no-cache'});if(r.ok)zwM=await r.json()}catch{}})();
+function vZhiwen(m){
+  const items=m&&Array.isArray(m.zhiwen123)?m.zhiwen123.filter(i=>i&&typeof i==='object'&&i.large===true):[];
+  const empty=!!m&&typeof m==='object'&&!Array.isArray(m)&&typeof m.date==='string'&&m.date>='2027-01-01';
+  if(!items.length&&!empty)return '';
+  const hasV=v=>v!=null&&String(v)!=='';
+  const h=(no,name,o)=>{
+    let ot='';
+    if(o!=null&&o!==''){const n=Number(o);if(!Number.isFinite(n))ot=String(o);else{const r=Math.round(n*10)/10;ot=Number.isInteger(r)?String(r):r.toFixed(1)}}
+    return '#'+E(no)+' '+E(name||'')+(ot?' ('+E(ot)+')':'');
+  };
+  const amt=a=>hasV(a)?' <span class="pzw-amount">'+E(a)+'</span>':'';
+  const d=String(m.date??'').trim().match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+  const mo=d?+d[2]:0,day=d?+d[3]:0;
+  const upd=mo>=1&&mo<=12&&day>=1&&day<=31?' <span class="dim sm pzw-updated">更新：'+mo+'/'+day+'</span>':'';
+  if(!items.length)return '<section id="pro-zhiwen123" style="margin-bottom:28px"><h2>🌟 智穩123'+upd+'</h2><article class="plan pzw-item"><p class="pzw-reason">沒有合適選項</p></article></section>';
+  return '<section id="pro-zhiwen123" style="margin-bottom:28px"><h2>🌟 智穩123'+upd+'</h2>'+items.map(i=>{
+    const cd=String(i.class||'')+(i.distance!=null&&i.distance!==''?String(i.distance):'');
+    const a=i.a12&&typeof i.a12==='object'?'<div class="pzw-a12">配腳：'+h(i.a12.no,i.a12.name,i.a12.odds)+(hasV(i.a12.stake)?' '+E(i.a12.stake):'')+amt(i.a12.amount)+'</div>':'';
+    return '<article class="plan pzw-item"><div class="pzw-race">第'+E(i.race)+'場'+(cd?' '+E(cd):'')+'</div>'+
+      '<div class="pzw-main">'+h(i.no,i.name,i.odds)+(hasV(i.stake)?' <span class="pzw-stake">'+E(i.stake)+'</span>':'')+amt(i.amount)+'</div>'+a+
+      (hasV(i.reason)?'<p class="pzw-reason">'+E(i.reason)+'</p>':'')+'</article>';
+  }).join('')+'</section>';
 }
 function vBets(){
-  return `<section style="margin-bottom:28px"><h2>全日值博榜</h2><div id="val">${vVal()}</div></section><h2>逐場策略</h2><div class="pls">${D.races.map(r=>plan(r,`<a href="#r${r.no}">第${r.no}場 <span class="dim sm">${E(r.cls)} ${r.dist}米・${E(r.time)}</span></a>`)).join('')}</div>`;
+  return `${vZhiwen(zwM)}<h2>逐場策略</h2><div class="pls">${D.races.map(r=>plan(r,`<a href="#r${r.no}">第${r.no}場 <span class="dim sm">${E(r.cls)} ${r.dist}米・${E(r.time)}</span></a>`)).join('')}</div>`;
 }
-addEventListener('click',e=>{const b=e.target.closest?.('[data-m]');if(b){mode=b.dataset.m;$('val').innerHTML=vVal();paint();$('val').querySelector(`[data-m=${mode}]`).focus()}});
 
 /* 我的選擇：每匹馬 a 首選、b 腳。存喺呢部機；喺 Claude 開就連帳戶一齊存 */
 const KEY='tips-'+D.date, load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch{return d}}, keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
@@ -460,7 +477,7 @@ function show(){
   to?to.scrollIntoView():scrollTo(0,0);
 }
 addEventListener('click',e=>{const a=e.target.closest?.('[data-j]');if(a)from=a.dataset.j});
-addEventListener('hashchange',show);show();
+addEventListener('hashchange',show);await zwReady;show();
 })();
 </script>
 </body>

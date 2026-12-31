@@ -7,7 +7,7 @@
   'use strict';
 
   const DATA_BASE = 'data';
-  const APP_DATA_VERSION = '20270101st';
+  const APP_DATA_VERSION = '20270101stzw';
   /** 馬膽 stake, same convention as the ledger heading: 獨贏 $100 · 位置 $300. */
   const STAKE_WIN = 100;
   const STAKE_PLACE = 300;
@@ -1009,13 +1009,14 @@
       '</article>';
   }
 
-  /** 智穩123. Absent unless at least one item has large === true. */
+  /** 智穩123. Items need large === true; from 2027-01-01 an empty card is shown. */
   function renderZhiwen123(meeting) {
     const existing = document.getElementById('zhiwen123');
     const items = meeting && Array.isArray(meeting.zhiwen123)
       ? meeting.zhiwen123.filter((item) => item && typeof item === 'object' && item.large === true)
       : [];
-    if (!items.length) {
+    const showEmpty = !items.length && meeting && typeof meeting.date === 'string' && meeting.date >= '2027-01-01';
+    if (!items.length && !showEmpty) {
       if (existing) existing.remove();
       return '';
     }
@@ -1024,7 +1025,9 @@
     el.className = 'panel zw123-panel';
     el.innerHTML =
       panelTitleHtml('🌟 智穩123', meeting && meeting.date) +
-      items.map(zhiwen123ItemHtml).join('');
+      (showEmpty
+        ? '<article class="zw123-item"><p class="zw123-reason">沒有合適選項</p></article>'
+        : items.map(zhiwen123ItemHtml).join(''));
     if (!existing) viewDetail.appendChild(el);
     return el.outerHTML;
   }
