@@ -1,0 +1,703 @@
+{
+  "id": "2027-01-01-st",
+  "date": "2027-01-01",
+  "venue": "沙田",
+  "title": "2027-01-01 沙田 11場賽事",
+  "venueCode": "ST",
+  "raceCount": 11,
+  "label": null,
+  "tipsTable": [
+    {
+      "race": 1,
+      "class": "五班",
+      "distance": 1000,
+      "first": {
+        "no": 1,
+        "name": "鄉村樂韻",
+        "style": "後",
+        "odds": 4.2
+      },
+      "second": {
+        "no": 8,
+        "name": "增旺",
+        "style": "中",
+        "odds": 5.9
+      },
+      "third": {
+        "no": 11,
+        "name": "建測精英",
+        "style": "中",
+        "odds": 7.5
+      },
+      "dark": {
+        "no": 6,
+        "name": "辣得金",
+        "style": "放",
+        "odds": 13
+      }
+    },
+    {
+      "race": 2,
+      "class": "四班",
+      "distance": 1200,
+      "first": {
+        "no": 6,
+        "name": "騰雲絕影",
+        "style": "後",
+        "odds": 2.8
+      },
+      "second": {
+        "no": 1,
+        "name": "丙午傳奇",
+        "style": "前",
+        "odds": 3.4
+      },
+      "third": {
+        "no": 10,
+        "name": "跨境駿馬",
+        "style": "前",
+        "odds": 11
+      },
+      "dark": {
+        "no": 3,
+        "name": "共利高",
+        "style": "前",
+        "odds": 17
+      }
+    },
+    {
+      "race": 3,
+      "class": "二班",
+      "distance": 1600,
+      "first": {
+        "no": 1,
+        "name": "包裝戰仕",
+        "style": "放",
+        "odds": 1.5
+      },
+      "second": {
+        "no": 7,
+        "name": "千帆駒",
+        "style": "後",
+        "odds": 16
+      },
+      "third": {
+        "no": 4,
+        "name": "風再起時",
+        "style": "後",
+        "odds": 16
+      },
+      "dark": {
+        "no": 3,
+        "name": "超輕鬆",
+        "style": "中",
+        "odds": 12
+      }
+    },
+    {
+      "race": 4,
+      "class": "四班",
+      "distance": 2000,
+      "first": {
+        "no": 11,
+        "name": "晉步贏",
+        "style": "中",
+        "odds": 8.1
+      },
+      "second": {
+        "no": 4,
+        "name": "喜豐年",
+        "style": "後",
+        "odds": 3.4
+      },
+      "third": {
+        "no": 9,
+        "name": "浪漫老撾",
+        "style": "後",
+        "odds": 10
+      },
+      "dark": {
+        "no": 13,
+        "name": "滿洛城",
+        "style": "前",
+        "odds": 14
+      }
+    },
+    {
+      "race": 5,
+      "class": "四班",
+      "distance": 1000,
+      "first": {
+        "no": 2,
+        "name": "極速神影",
+        "style": "中",
+        "odds": 5.9
+      },
+      "second": {
+        "no": 12,
+        "name": "金創福威",
+        "style": "後",
+        "odds": 9.6
+      },
+      "third": {
+        "no": 5,
+        "name": "威武星耀",
+        "style": "中",
+        "odds": 8.8
+      },
+      "dark": {
+        "no": 8,
+        "name": "日出東方",
+        "style": "中",
+        "odds": 13
+      }
+    },
+    {
+      "race": 6,
+      "class": "四班",
+      "distance": 1600,
+      "first": {
+        "no": 13,
+        "name": "你知我寶",
+        "style": "中",
+        "odds": 3.9
+      },
+      "second": {
+        "no": 3,
+        "name": "量子力奇",
+        "style": "中",
+        "odds": 5.2
+      },
+      "third": {
+        "no": 2,
+        "name": "絲王之王",
+        "style": "後",
+        "odds": 4.5
+      },
+      "dark": {
+        "no": 6,
+        "name": "潮州高球",
+        "style": "中",
+        "odds": 8.1
+      }
+    },
+    {
+      "race": 7,
+      "class": "四班",
+      "distance": 1400,
+      "first": {
+        "no": 3,
+        "name": "熱氣球",
+        "style": "中",
+        "odds": 4
+      },
+      "second": {
+        "no": 5,
+        "name": "太子",
+        "style": "後",
+        "odds": 7
+      },
+      "third": {
+        "no": 11,
+        "name": "潮流勇駒",
+        "style": "後",
+        "odds": 9.2
+      },
+      "dark": {
+        "no": 2,
+        "name": "超拍檔",
+        "style": "前",
+        "odds": 18
+      }
+    },
+    {
+      "race": 8,
+      "class": "三級賽",
+      "distance": 1400,
+      "first": {
+        "no": 7,
+        "name": "實力股",
+        "style": "前",
+        "odds": 3.8
+      },
+      "second": {
+        "no": 3,
+        "name": "首飾天空",
+        "style": "後",
+        "odds": 4.1
+      },
+      "third": {
+        "no": 1,
+        "name": "翠紅",
+        "style": "前",
+        "odds": 3.6
+      },
+      "dark": {
+        "no": 5,
+        "name": "美麗星晨",
+        "style": "前",
+        "odds": 9.2
+      }
+    },
+    {
+      "race": 9,
+      "class": "三班",
+      "distance": 1200,
+      "first": {
+        "no": 1,
+        "name": "伯樂之星",
+        "style": "後",
+        "odds": 3.3
+      },
+      "second": {
+        "no": 6,
+        "name": "綫路新星",
+        "style": "中",
+        "odds": 11
+      },
+      "third": {
+        "no": 2,
+        "name": "超和平",
+        "style": "放",
+        "odds": 7.3
+      },
+      "dark": {
+        "no": 4,
+        "name": "智搏",
+        "style": "後",
+        "odds": 36
+      }
+    },
+    {
+      "race": 10,
+      "class": "三班",
+      "distance": 1600,
+      "first": {
+        "no": 2,
+        "name": "泰力",
+        "style": "後",
+        "odds": 6.4
+      },
+      "second": {
+        "no": 12,
+        "name": "健康波",
+        "style": "後",
+        "odds": 5
+      },
+      "third": {
+        "no": 1,
+        "name": "綠至尊",
+        "style": "中",
+        "odds": 2.9
+      },
+      "dark": {
+        "no": 6,
+        "name": "共享富裕",
+        "style": "後",
+        "odds": 16
+      }
+    },
+    {
+      "race": 11,
+      "class": "三班",
+      "distance": 1400,
+      "first": {
+        "no": 14,
+        "name": "閃電奇駿",
+        "style": "後",
+        "odds": 3.3
+      },
+      "second": {
+        "no": 8,
+        "name": "仁仁有餘",
+        "style": "後",
+        "odds": 13
+      },
+      "third": {
+        "no": 3,
+        "name": "包裝明將",
+        "style": "前",
+        "odds": 6.3
+      },
+      "dark": {
+        "no": 6,
+        "name": "大眾福星",
+        "style": "後",
+        "odds": 13
+      }
+    }
+  ],
+  "dailyPicks": [
+    {
+      "race": 10,
+      "class": "三班",
+      "distance": 1600,
+      "no": 2,
+      "name": "泰力",
+      "style": "後",
+      "odds": 6.4,
+      "badge": "⭐ 全日心水",
+      "oddsWin": null,
+      "oddsPlace": null
+    },
+    {
+      "race": 5,
+      "class": "四班",
+      "distance": 1000,
+      "no": 2,
+      "name": "極速神影",
+      "style": "中",
+      "odds": 5.9,
+      "oddsWin": null,
+      "oddsPlace": null
+    },
+    {
+      "race": 4,
+      "class": "四班",
+      "distance": 2000,
+      "no": 11,
+      "name": "晉步贏",
+      "style": "中",
+      "odds": 8.1,
+      "oddsWin": null,
+      "oddsPlace": null
+    }
+  ],
+  "dailyPicksHint": "(只選賠率2.5倍或以上)",
+  "betStrategy": {
+    "unit": null,
+    "dayTotal": null,
+    "races": {
+      "1": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "6 位置細注；1 獨贏唔追，除非回到5倍以上",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "1 膽拖 8, 11, 6（以位置Q為主）",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "1 > 8, 11, 6, 13",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "單膽，因為1號久休復出，唔用雙膽。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "2": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "10 獨贏細注；位置2.9倍要逾34%上名機會先打和，唔建議",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "6 膽拖 1, 10, 3",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "6 > 1, 10, 3, 8",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "用單膽，因為1號13檔有失手風險。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "3": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "獨贏放棄；4 位置細注",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "連贏：1 膽拖 7, 4；位置Q：1 拖 4",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "1 > 7, 4, 3, 2",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "連贏5.0倍、5.3倍，約打和，加埋3號就冇肉。位置Q 1拖4有2.7倍，全場最值博；1拖7得1.6倍，唔好掂。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "4": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "11 以位置為主，獨贏細注；13 可另加細注位置",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "11 膽拖 4, 9, 13",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "11 > 4, 9, 12, 13, 7",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "單膽多腳，唔用雙膽。位置Q參考：4-11約6倍，9-11約17倍，11-13約21倍。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "5": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "2 位置；8 獨贏細注",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "2 膽拖 12, 5, 8",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "2 > 12, 5, 8, 6, 14",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "四連環單膽五腳，共10注。四重彩要排次序，注數多好多，今場初出馬多，唔建議。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "6": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "3 位置；獨贏冇明顯值博，唔追",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "13 膽拖 3, 2, 6",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "13 > 3, 2, 6, 4, 12",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "四連環單膽五腳，共10注。13號最大機會入位，所以做膽；3號位置賠率較抵，所以落位置。兩匹都有明顯疑問，唔用雙膽。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "7": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "11、2 位置細注；3 獨贏4.0倍冇水位，唔建議追",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "3 膽拖 5, 11, 2",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "3 > 5, 11, 2, 12, 14, 7",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "單膽多腳，唔用雙膽。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "8": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "5 獨贏細注；7 要4倍或以上先考慮獨贏，位置1.1倍冇肉",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "7 膽拖 3, 5, 1",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "7 > 3, 1, 5, 4",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "單膽，唔夠信心用雙膽。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "9": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "6 位置為主，獨贏細注",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "1 膽拖 6, 4, 11",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "1 > 2, 4, 6, 11, 14",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "1號係最大機會入位，但要靠配腳先有回報，所以做膽而唔買佢獨贏。1拖2位置Q只得2.6倍，冇肉，唔買。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "10": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "2 獨贏；6 位置細注",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "2 膽拖 1, 6, 12",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "2 > 1, 12, 6, 7, 9",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "2拖12要減注：連贏只得6.7倍，位置Q 2.7倍，只作防守。用單膽，因為2、12、6都係後上馬，步速一慢會一齊死。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      },
+      "11": {
+        "bets": [
+          {
+            "method": "獨贏/位置 (W/P)",
+            "detail": "8 獨贏及位置",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "連贏/位置Q (Q/QP)",
+            "detail": "14 膽拖 8, 3, 6",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "四連環",
+            "detail": "14 > 8, 3, 6, 1",
+            "units": null,
+            "stake": null
+          },
+          {
+            "method": "",
+            "detail": "單膽，首選未試過路程，唔用雙膽。",
+            "units": null,
+            "stake": null
+          }
+        ],
+        "raceTotal": null,
+        "unit": null
+      }
+    }
+  }
+}
