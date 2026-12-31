@@ -1,6 +1,22 @@
 {
   "meetings": [
     {
+      "id": "2027-01-01-st",
+      "date": "2027-01-01",
+      "venue": "沙田",
+      "venueCode": "ST",
+      "raceCount": 11,
+      "label": null,
+      "file": "meetings/2027-01-01-st.json",
+      "banker": {
+        "race": 10,
+        "no": 2,
+        "name": "泰力",
+        "odds": 6.4
+      },
+      "bankerPlace": null
+    },
+    {
       "id": "2026-12-29-hv",
       "date": "2026-12-29",
       "venue": "快活谷",
