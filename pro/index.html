@@ -167,6 +167,9 @@ main{padding-block:18px 28px}
 .abg a[data-mk]{box-shadow:inset 0 0 0 2.500px var(--m)}.abg strong{display:block;font-size:calc(clamp(13px,3.9vw,16px)*var(--fs));white-space:nowrap;color:var(--c)}
 .abg .o{display:flex;justify-content:center;align-items:center;gap:5px;font-size:calc(13px*var(--fs));color:var(--dim)}.abg .o .n{font-size:calc(17px*var(--fs));color:var(--gold)}.abg .silk{width:18px;height:22px}
 .abr{margin-top:26px}
+.abg .abdd{display:block;width:max-content;margin:4px auto 0;padding:1px 6px;border-radius:5px;background:var(--cold);color:var(--onc);font-size:calc(12px*var(--fs));font-weight:700;line-height:1.25;white-space:nowrap}
+.me .medd{display:block}
+.sw.dd{background:var(--cold)}
 /* 備註、關注 */
 .stp{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;margin:4px -40px -6px 0}
 .fl{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 6px;border:0;background:none;color:var(--dim);font:700 14px/1 inherit;font-family:inherit;cursor:pointer}
@@ -363,7 +366,7 @@ function list(r,no){
 function vAB(){
   const R=D.races.filter(r=>r.runners.some(h=>h.ab));
   if(!R.length)return '<h2>A1 A2 A3</h2><p class="dim">今日未有 A1 A2 A3 資料。</p>';
-  return `<h2>A1 A2 A3</h2><p class="dim sm">每組由上至下排。有顏色嘅馬名係貼士四甲：綠色首選，橙色冷腳。撳馬名睇分析。</p>${R.map(r=>{const G=[...new Set(r.runners.filter(h=>h.ab).map(h=>h.ab.split('.')[0]))].sort();return `<section class="abr"><h2><a href="#r${r.no}">第${r.no}場 <span class="dim sm">${E(r.time)}・${E(r.cls)} ${r.dist}米</span></a></h2><div class="abg">${G.map(g=>`<div><h3>${E(g)}<small>${ord(r,g)}</small></h3>${r.runners.filter(h=>h.ab?.split('.')[0]===g).sort((a,b)=>abk(a)-abk(b)).map(h=>`<a href="${link(r,h)}" class="${h.pick?'p'+h.pick:''}" ${id(r,h)}>${abt(h)}<strong>${N(h.no)} ${E(h.name)}</strong><span class="o">${sk(h)}${h.pick?PK[h.pick]:''}${h.abWin?N(O(h.abWin)):''}</span></a>`).join('')}</div>`).join('')}</div></section>`}).join('')}<p class="dim sm" style="margin-top:14px">次序同賠率來源：${E(D.abNote||'')}。</p>`;
+  return `<h2>A1 A2 A3</h2><p class="dim sm">每組由上至下排。有顏色嘅馬名係貼士四甲：綠色首選，橙色冷腳。撳馬名睇分析。</p>${R.map(r=>{const G=[...new Set(r.runners.filter(h=>h.ab).map(h=>h.ab.split('.')[0]))].sort();return `<section class="abr"><h2><a href="#r${r.no}">第${r.no}場 <span class="dim sm">${E(r.time)}・${E(r.cls)} ${r.dist}米</span></a></h2><div class="abg">${G.map(g=>`<div><h3>${E(g)}<small>${ord(r,g)}</small></h3>${r.runners.filter(h=>h.ab?.split('.')[0]===g).sort((a,b)=>abk(a)-abk(b)).map(h=>`<a href="${link(r,h)}" class="${h.pick?'p'+h.pick:''}" ${id(r,h)}>${abt(h)}<strong>${N(h.no)} ${E(h.name)}</strong><span class="o">${sk(h)}${h.pick?PK[h.pick]:''}${h.abWin?N(O(h.abWin)):''}</span>${h.doubleDrop===true?'<span class="abdd">雙跌</span>':''}</a>`).join('')}</div>`).join('')}</div></section>`}).join('')}<p class="dim sm" style="margin-top:14px">次序同賠率來源：${E(D.abNote||'')}。</p>`;
 }
 function vRace(r,no){
   const i=D.races.indexOf(r),a=D.races[i-1],b=D.races[i+1];
@@ -424,7 +427,7 @@ function paint(){
   document.querySelectorAll('.fl[data-f]').forEach(e=>{const o=has(e.dataset.f,e.classList.contains('c')?'c':'d');e.classList.toggle('on',o);e.setAttribute('aria-pressed',o)});
   document.querySelectorAll('.nt[data-t]').forEach(e=>{e.classList.toggle('on',has(e.dataset.t,'c'));const i=e.firstElementChild;if(i!==document.activeElement)i.value=S.n[e.dataset.t]||''});
   const r=race((location.hash.match(/^#r(\d+)/)||[])[1]),me=$('me');
-  if(me&&r){const p=ABCD.map(k=>[k,mine(r,k)]).filter(x=>x[1].length);me.innerHTML=p.length?p.map(([k,h])=>`<span class="sw ${k}"></span>${MK[k]} <b>${h.map(x=>x.no+' '+E(x.name)).join('、')}</b>`).join(''):'<span class="dim sm">右邊個格：撳一下揀首選，再撳轉做腳，三撳取消。</span>'}
+  if(me&&r){const dd=r.runners.filter(h=>h.doubleDrop===true);const p=ABCD.map(k=>[k,mine(r,k)]).filter(x=>x[1].length);me.innerHTML=(p.length?p.map(([k,h])=>`<span class="sw ${k}"></span>${MK[k]} <b>${h.map(x=>x.no+' '+E(x.name)).join('、')}</b>`).join(''):'<span class="dim sm">右邊個格：撳一下揀首選，再撳轉做腳，三撳取消。</span>') + (dd.length?'<span class="medd"><span class="sw dd"></span>雙跌 <b>'+dd.map(x=>x.no+' '+E(x.name)).join('、')+'</b></span>':'')}
 }
 function save(){S.at=Date.now();keep(KEY,S);paint();clearTimeout(timer);timer=setTimeout(()=>cloud?.set(fill(S)).catch(()=>{}),700)}
 function vMine(){
